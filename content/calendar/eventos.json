@@ -95,6 +95,14 @@
       "nombre": "Uso de pases: Noche de la Adivinación",
       "inicio": "2026-10-10T06:00",
       "fin": "2026-11-28T05:59"
+    },
+    {
+      "id": "gestion-fantastica",
+      "tipo": "temporada",
+      "categoria": "temporada",
+      "nombre": "Temporada de Gestión Fantástica",
+      "inicio": "2026-12-12T06:00",
+      "fin": "2027-01-30T05:59"
     }
   ]
 }

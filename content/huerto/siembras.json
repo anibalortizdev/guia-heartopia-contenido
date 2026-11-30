@@ -315,6 +315,26 @@
       "evento": "Temporada de hielo y nieve",
       "certificable": false,
       "imagen": "huerto/images/siembras/rabano.webp"
+    },
+    {
+      "id": "brocoli",
+      "nombre": "Brócoli",
+      "nivelSiembra": 1,
+      "precioSemilla": 10,
+      "fuenteSemilla": "Tienda de jardinería (exclusivo de temporada)",
+      "tiempoCrecimientoMinutos": 15,
+      "precioVentaEstrellas": [
+        30,
+        40,
+        50,
+        60,
+        90
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "huerto/images/siembras/brocoli.webp"
     }
   ]
 }

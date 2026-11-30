@@ -1,5 +1,5 @@
 {
-  "contentVersion": 31,
+  "contentVersion": 32,
   "minAppVersionCode": 36,
   "publishedOn": "2026-11-30",
   "files": [
@@ -11,8 +11,8 @@
     },
     {
       "path": "calendar/eventos.json",
-      "size": 2421,
-      "sha256": "6ec5f69c291df2f59df7c9f4c20155b8ba641c088f79861b123cc60eaf80c3e6"
+      "size": 2648,
+      "sha256": "8acb6059bde86713af9a7bc10d5e18e9d4e12722f3ce0c3405cfd1e65faf45f1"
     },
     {
       "path": "catalog/CREDITOS.md",
@@ -21,8 +21,8 @@
     },
     {
       "path": "catalog/creatures.json",
-      "size": 201925,
-      "sha256": "5229b7af7994d0d31756576afae998c056180d2fc2566c5bc64866d48b0ddfcd"
+      "size": 211108,
+      "sha256": "2c3d7390a499de91c5f99e2131fdb6c6810a532925cfccba28bf921d883b1483"
     },
     {
       "path": "catalog/images/bird-african-olive-pigeon.webp",
@@ -40,6 +40,12 @@
       "path": "catalog/images/bird-amur-falcon.webp",
       "size": 88566,
       "sha256": "3f1cb88241ca9a11a286b017dd0d0b83ccefd7d2d4f4c3f0017635e68ee7a9a7",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "catalog/images/bird-apple-green-opaline-lovebird.webp",
+      "size": 35058,
+      "sha256": "ea2c74fb0407eff80884f846f716a74f14f995e2326b07120bd69fab898515f9",
       "minAppVersionCode": 44
     },
     {
@@ -529,6 +535,12 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "catalog/images/bird-rosy-faced-lovebird.webp",
+      "size": 45638,
+      "sha256": "61c7566a3e80cacc06284a092dc9b6789e9c1a3446d1b3b9be11393c8c805cef",
+      "minAppVersionCode": 44
+    },
+    {
       "path": "catalog/images/bird-ruddy-shelduck.webp",
       "size": 73694,
       "sha256": "287acbe684215b0be5f0b3cac95e2f19a4120a03797ee5175897b0ef55b8b279",
@@ -583,6 +595,12 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "catalog/images/bird-sulphur-crested-cockatoo.webp",
+      "size": 32104,
+      "sha256": "27edad7b2d13b2e102fbdf248b90c47f8068f483ad4dad425976dc0381f586e6",
+      "minAppVersionCode": 44
+    },
+    {
       "path": "catalog/images/bird-tanzanian-woolly-bat.webp",
       "size": 119828,
       "sha256": "873b1d61ccfba29f8e9e75768543a43d577973450e129cd4bfa661d2c82e6f59",
@@ -598,6 +616,12 @@
       "path": "catalog/images/bird-truffle-raven.webp",
       "size": 114384,
       "sha256": "1f6d7507177d7613220f0a94d353be2c0002de3d34acc0088663c0bb2b7b93a8",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "catalog/images/bird-turquoise-isa-lovebird.webp",
+      "size": 41990,
+      "sha256": "873bd824833fd3084fb9952b5ef61c79b02102e50cfd1c377d3116c98032889b",
       "minAppVersionCode": 44
     },
     {
@@ -706,6 +730,12 @@
       "path": "catalog/images/bird-yellow-bellied-flycatcher.webp",
       "size": 80390,
       "sha256": "be67e1596357a078a0a99c8a52d26bab7e9aec1dd316a8ef4b30283d5242a168",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "catalog/images/bird-yellow-peach-faced-lovebird.webp",
+      "size": 45030,
+      "sha256": "94389682ee555dd43074c7b73634237d157cecd802c311e16aec56c36bf683c5",
       "minAppVersionCode": 44
     },
     {
@@ -1057,6 +1087,12 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "catalog/images/fish-golden-bristlenose-pleco.webp",
+      "size": 32638,
+      "sha256": "23724f9371caa6cede90360466afab0736765c401d4dac3d7c6077640ddedc88",
+      "minAppVersionCode": 44
+    },
+    {
       "path": "catalog/images/fish-golden-cuttlefish.webp",
       "size": 160202,
       "sha256": "5484895a40a73fae90f9bd332aafe4110907f8489922430222933dd11f251eca",
@@ -1072,6 +1108,12 @@
       "path": "catalog/images/fish-golden-king-crab.webp",
       "size": 148702,
       "sha256": "ea52d71648caa351abb74b39c30f5d3710cfec561556acac993fb828b18b687e",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "catalog/images/fish-golden-pink-guppy.webp",
+      "size": 31944,
+      "sha256": "7d3d4997a0a02a2830297ef5816566393f1bbdbdd50b5edb9f447d8b7ec33495",
       "minAppVersionCode": 44
     },
     {
@@ -1159,6 +1201,12 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "catalog/images/fish-longhorn-cowfish.webp",
+      "size": 33856,
+      "sha256": "301cbd48a5743d83bf8798ea713c706f27fc1fa1fd3f39569543c92777210e91",
+      "minAppVersionCode": 44
+    },
+    {
       "path": "catalog/images/fish-mahi-mahi.webp",
       "size": 65558,
       "sha256": "6dbd03bac438c85e700b08917dd8cd065d73a6eddf98052d9c130da7c5146e0b",
@@ -1168,6 +1216,12 @@
       "path": "catalog/images/fish-mandarin-fish.webp",
       "size": 128192,
       "sha256": "4f9b56b9489a6e763a7f07d707be48d89f902df131fe66ea2ff6c041e8c09563",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "catalog/images/fish-medaka.webp",
+      "size": 23686,
+      "sha256": "d8522710582efcd6d2c291c3821e4a03b6d500c9d57b7aee59c7168351f24bb0",
       "minAppVersionCode": 44
     },
     {
@@ -1378,6 +1432,12 @@
       "path": "catalog/images/fish-skipjack-tuna.webp",
       "size": 57818,
       "sha256": "d99e226fbf51e7729c97f821a16ada75937791fd9b5f2337f2aacc7ff3aa2b6a",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "catalog/images/fish-sky-blue-ribbon-guppy.webp",
+      "size": 25866,
+      "sha256": "d3c4a9881974993f5160a077c128c1869737006eb057810412442ea44ee74706",
       "minAppVersionCode": 44
     },
     {
@@ -1759,6 +1819,12 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "catalog/images/insect-golden-tortoise-beetle.webp",
+      "size": 38786,
+      "sha256": "08d7833ec4e8d9d87f25c6f7160cb780b3e66d49e366defd54ddb5e1dacab85d",
+      "minAppVersionCode": 44
+    },
+    {
       "path": "catalog/images/insect-goliath-beetle.webp",
       "size": 92866,
       "sha256": "a4c38c089965198ec563da9f6d56c7c799cc494be6f8906c0e0df3a434608a36",
@@ -1849,6 +1915,12 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "catalog/images/insect-longan-lanternfly.webp",
+      "size": 45632,
+      "sha256": "df703af6adfe538073e827483d9c37375cd2515ebf2124422aee227b5b073c03",
+      "minAppVersionCode": 44
+    },
+    {
       "path": "catalog/images/insect-mandarin-dung-beetle.webp",
       "size": 95792,
       "sha256": "def0f0e94db5776634a3fbffcdce01a402f524f076ab2abd1ebd3d596ad0160e",
@@ -1924,6 +1996,12 @@
       "path": "catalog/images/insect-picasso-bug.webp",
       "size": 147120,
       "sha256": "ee065792b6f860b2cd8c21fe6d335f6849185cfdad9a9c232cb9cb992764273d",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "catalog/images/insect-picasso-moth.webp",
+      "size": 48530,
+      "sha256": "04e76d168942e56ac656be4891b6d6e83b83ad2165ad9e0b3bbb04bd5fb95f7a",
       "minAppVersionCode": 44
     },
     {
@@ -2092,6 +2170,18 @@
       "path": "catalog/images/insect-truffle-dung-beetle.webp",
       "size": 82394,
       "sha256": "4b87d34dcb52f84a9adb915e226a8dd2309cdcda46af6c7d57fd6c24430b2bc2",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "catalog/images/insect-venezuelan-poodle-moth.webp",
+      "size": 54454,
+      "sha256": "d8ab0840385fa72b1b8d421e3b96302ce20a262cfb0380ebaecd1bb010600d87",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "catalog/images/insect-violin-beetle.webp",
+      "size": 37894,
+      "sha256": "93308efaeb29c8e3d6d60bd6e11af210754186461d9ccfac55e3d6c89039d441",
       "minAppVersionCode": 44
     },
     {
@@ -2611,6 +2701,42 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/churros-clasicos.webp",
+      "size": 52408,
+      "sha256": "0645ce8721a3eb066e18d8facf419a0226d28beb0ad2093faa872ebf9eb42e1e",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/churros-con-salsa-de-chocolate.webp",
+      "size": 45542,
+      "sha256": "b212cd77d867a6cdbd0b6d5207d70174848038d5bbbf4a6b763bcab95b44fb7c",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/churros-con-salsa-de-fresa.webp",
+      "size": 51978,
+      "sha256": "0598a59773ade76c0e7f34e3a75c6efa386310f4751fdc0c95f5cabebddab942",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/churros-con-salsa-de-pina.webp",
+      "size": 52254,
+      "sha256": "839cce8dc16fa6f70376c55b51212b1a69497e1e36245b4dbbb868a14ace2c19",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/churros-con-salsa-de-uva.webp",
+      "size": 52434,
+      "sha256": "905f78552fda5780dc2baa472e5a40ca65bf2a9e4e8d7c1c8dd86f1c2b1dde22",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/churros-de-matcha.webp",
+      "size": 50370,
+      "sha256": "b252832bb635f16e16f0dcebc372aab884831a829e5da53ad913cb43362a391c",
+      "minAppVersionCode": 44
+    },
+    {
       "path": "cocina/images/combo-colorido-para-ver-peliculas.webp",
       "size": 148390,
       "sha256": "1bc6e8dd3a666ddcc862fc70d2615949ca2c84ec72148272b14d5e0fdd460d06",
@@ -2620,6 +2746,12 @@
       "path": "cocina/images/combo-divertido-de-bloques.webp",
       "size": 99306,
       "sha256": "185beadaa53257efadae6fe13f9c20a39d7967caf4d5dfe703fc7cd005cbf964",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/combo-festivo-fantastico.webp",
+      "size": 50340,
+      "sha256": "3ecebbb9af2d1bafa204de2c6228ac7d61961e468e5311e85489bb363de07c27",
       "minAppVersionCode": 44
     },
     {
@@ -2659,6 +2791,36 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/crepe-clasica.webp",
+      "size": 35574,
+      "sha256": "d37f3e1a35f6d2720a3678d4659286d71c2d9e4e2552e0d24cbbb848e1817690",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/crepe-de-chocolate.webp",
+      "size": 36186,
+      "sha256": "e641298b2fbeba77cd4726da8a8808f05fe667f1630d0c5a745376e8628e9de8",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/crepe-de-fresa.webp",
+      "size": 49098,
+      "sha256": "efd0bb8727bc1c9e317ae0342642d08fb088ef1f49f752b1db4d18753bb29655",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/crepe-de-mandarina.webp",
+      "size": 46268,
+      "sha256": "b4cfceafbcb2accc319ad907664b5b2dd84e41fa77e71b93d0c541bbf36f60e8",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/crepe-de-matcha.webp",
+      "size": 37924,
+      "sha256": "fe5e9dd26a1f22f956e003660f7a7f5e7b9d21e66a188a942aa9b2ac8fa91463",
+      "minAppVersionCode": 44
+    },
+    {
       "path": "cocina/images/donburi-de-huevo-recomendado-por-bancho.webp",
       "size": 158062,
       "sha256": "62eb6d2f1b7611864844d959cf98868e2cfff80d7062ac7e8dc11f2ed453d24e",
@@ -2668,6 +2830,12 @@
       "path": "cocina/images/dulce-festivo.webp",
       "size": 150860,
       "sha256": "7c06dd953696bc33df1a7bd01a35fc70be6497fe35e04714145e717d77072e19",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ensalada-caprese.webp",
+      "size": 54056,
+      "sha256": "cc9e355a32c82421174af152bbb399ad9d07326cb027f635fda999822a6661cb",
       "minAppVersionCode": 44
     },
     {
@@ -2692,6 +2860,12 @@
       "path": "cocina/images/estofado-a-la-rural.webp",
       "size": 151836,
       "sha256": "dd884006d8fbe4a02224d608ba6c67003327a0f23f9fbec5e305df1f59e42e6c",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/estofado-de-res-en-salsa-roja.webp",
+      "size": 52618,
+      "sha256": "76f4ec704245723b001e5e80b55f1d613f996b84f1885fa4b093da7901c1fef5",
       "minAppVersionCode": 44
     },
     {
@@ -2896,6 +3070,12 @@
       "path": "cocina/images/ingredientes/aceite-comestible.webp",
       "size": 27812,
       "sha256": "921925934fe0f0f757e3dc4e87121115a5210150f60e7ecc00d1eee09100e9d7",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/aceite-de-oliva-selecto.webp",
+      "size": 63416,
+      "sha256": "0d40b8cb8f0aceceea21e3bceb6d11019ff2dd82c3f0be1cb982aec80f432e7d",
       "minAppVersionCode": 44
     },
     {
@@ -3370,6 +3550,12 @@
       "path": "cocina/images/mermelada-mixta.webp",
       "size": 111376,
       "sha256": "2367f4a1b610efcec4fd8973f0ba719b7d74d8242834ff8e2dbaa7811f198d36",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/mont-blanc-de-calabaza.webp",
+      "size": 49406,
+      "sha256": "7f132e4ba6346103795dbc076783dc4cf6e503125746e9d385509dd36c61605f",
       "minAppVersionCode": 44
     },
     {
@@ -3919,6 +4105,30 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/te-negro-caliente-con-frutas.webp",
+      "size": 45716,
+      "sha256": "df54d3e18684b2be469a8c76a37e1d12efc5f9c0cd790eedf84764580c6bd8f6",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/te-negro-caliente-con-frutos-rojos.webp",
+      "size": 42578,
+      "sha256": "19cffebbddc66680bf5ee5e33e70128779603f8134800a9a23db026d32f3968f",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/te-negro-caliente-con-mandarina.webp",
+      "size": 40288,
+      "sha256": "0cb2396184f65dac751eb4b8fda4484db5c547ce5a5d9e79c7d264b5b4fcc8db",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/te-negro-caliente-con-manzana.webp",
+      "size": 62162,
+      "sha256": "dfaff8a1e674f337e3108b10fc4d2f593a9cf66c3439b6913c2d457f7a8608e2",
+      "minAppVersionCode": 44
+    },
+    {
       "path": "cocina/images/te-negro-de-arandano-primaveral.webp",
       "size": 114532,
       "sha256": "ec8982831d7a0884e42364c6f1f2cc17358d37004280e7b5eba2fe015b9ddbb5",
@@ -4016,8 +4226,8 @@
     },
     {
       "path": "cocina/recetas.json",
-      "size": 202754,
-      "sha256": "95a4cf469149f64267285ddb7442949381dcb90ac1ecf92fca0d35073adb3209",
+      "size": 221828,
+      "sha256": "55d56a16a862bf2d6bcc156984f50eb91ef696b2a91acbe8fc6e2a8a05c80c87",
       "minAppVersionCode": 39
     },
     {
@@ -4028,8 +4238,8 @@
     },
     {
       "path": "huerto/flores.json",
-      "size": 35935,
-      "sha256": "49f9befb1568091f3c96e8e65173e6ad97a24d71ac1efa9d947c7b6435b4832b",
+      "size": 39317,
+      "sha256": "94d08b3636d7f574315d99527a17a0219bbe185dfbfa568fd896cfd76a6c9935",
       "minAppVersionCode": 38
     },
     {
@@ -4378,6 +4588,12 @@
       "path": "huerto/images/flores/jacinto-crepusculo.webp",
       "size": 104392,
       "sha256": "2413a943db2f82216143ea1e2114aaa5e5c05e428d72b82bb4bff76405842894",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "huerto/images/flores/jacinto-de-agua.webp",
+      "size": 68340,
+      "sha256": "2749a4a336cedea41b1dba1ab07a930a52015e8f4ff5d37b8b2c159953fe17be",
       "minAppVersionCode": 44
     },
     {
@@ -4759,6 +4975,12 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "huerto/images/siembras/brocoli.webp",
+      "size": 55194,
+      "sha256": "0f06471c619d44d8267cc5535af388b61c47fd32b6209b9c844c8dd08f559809",
+      "minAppVersionCode": 44
+    },
+    {
       "path": "huerto/images/siembras/cactus-de-tuna.webp",
       "size": 153736,
       "sha256": "2c938c6b9e1e9d4e11f0aee38dc4f51a0605cdaf454532cdcb5634a6b05b3893",
@@ -4868,8 +5090,8 @@
     },
     {
       "path": "huerto/siembras.json",
-      "size": 8185,
-      "sha256": "875e019cef4c587a112e9688f5129d3f75585e33895ce6ecb1a4e6d44333d07f",
+      "size": 8838,
+      "sha256": "ba270e3baa1bb4de999777b3a2358266f943b964d4a8c34a2c2d51290f840488",
       "minAppVersionCode": 38
     }
   ]

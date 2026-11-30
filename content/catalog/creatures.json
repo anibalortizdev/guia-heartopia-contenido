@@ -9183,6 +9183,401 @@
       "sourceUrl": "",
       "extractedOn": "",
       "imageUrl": "asset:catalog/images/wildlife-penguin.webp"
+    },
+    {
+      "id": "fish-longhorn-cowfish",
+      "category": "Peces",
+      "name": "Pez cofre cornudo",
+      "nameEn": "Longhorn Cowfish",
+      "location": [
+        "Evento de peces arcoíris"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "shadow": "Pequeño",
+      "imageUrl": "asset:catalog/images/fish-longhorn-cowfish.webp"
+    },
+    {
+      "id": "fish-golden-bristlenose-pleco",
+      "category": "Peces",
+      "name": "Ancistrus dorado",
+      "nameEn": "Golden Bristlenose Pleco",
+      "location": [
+        "Lago del monte termal"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "shadow": "Mediano",
+      "imageUrl": "asset:catalog/images/fish-golden-bristlenose-pleco.webp"
+    },
+    {
+      "id": "fish-medaka",
+      "category": "Peces",
+      "name": "Medaka de vista superior",
+      "nameEn": "Medaka",
+      "location": [
+        "Lago del monte termal"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "shadow": "Pequeño",
+      "imageUrl": "asset:catalog/images/fish-medaka.webp"
+    },
+    {
+      "id": "fish-golden-pink-guppy",
+      "category": "Peces",
+      "name": "Guppy dorado rosado",
+      "nameEn": "Golden Pink Guppy",
+      "location": [
+        "Lago del monte termal"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "shadow": "Pequeño",
+      "imageUrl": "asset:catalog/images/fish-golden-pink-guppy.webp"
+    },
+    {
+      "id": "fish-sky-blue-ribbon-guppy",
+      "category": "Peces",
+      "name": "Guppy cinta",
+      "nameEn": "Sky Blue Ribbon Guppy",
+      "location": [
+        "Lago del monte termal"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "shadow": "Pequeño",
+      "imageUrl": "asset:catalog/images/fish-sky-blue-ribbon-guppy.webp"
+    },
+    {
+      "id": "insect-venezuelan-poodle-moth",
+      "category": "Insectos",
+      "name": "Polilla caniche venezolana",
+      "nameEn": "Venezuelan Poodle Moth",
+      "location": [
+        "Evento de insectos asombrosos"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "imageUrl": "asset:catalog/images/insect-venezuelan-poodle-moth.webp"
+    },
+    {
+      "id": "insect-picasso-moth",
+      "category": "Insectos",
+      "name": "Polilla de jeroglíficos",
+      "nameEn": "Picasso Moth",
+      "location": [
+        "Monte de ballena"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "imageUrl": "asset:catalog/images/insect-picasso-moth.webp"
+    },
+    {
+      "id": "insect-golden-tortoise-beetle",
+      "category": "Insectos",
+      "name": "Escarabajo tortuga dorado",
+      "nameEn": "Golden Tortoise Beetle",
+      "location": [
+        "Florimolino"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "imageUrl": "asset:catalog/images/insect-golden-tortoise-beetle.webp"
+    },
+    {
+      "id": "insect-violin-beetle",
+      "category": "Insectos",
+      "name": "Escarabajo violín",
+      "nameEn": "Violin Beetle",
+      "location": [
+        "Costa púrpura"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "imageUrl": "asset:catalog/images/insect-violin-beetle.webp"
+    },
+    {
+      "id": "insect-longan-lanternfly",
+      "category": "Insectos",
+      "name": "Cigarra linterna",
+      "nameEn": "Longan Lanternfly",
+      "location": [
+        "Monte de ballena"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "imageUrl": "asset:catalog/images/insect-longan-lanternfly.webp"
+    },
+    {
+      "id": "bird-sulphur-crested-cockatoo",
+      "category": "Pájaros",
+      "name": "Cacatúa galerita",
+      "nameEn": "Sulphur-Crested Cockatoo",
+      "location": [
+        "Evento de loros coloridos"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "imageUrl": "asset:catalog/images/bird-sulphur-crested-cockatoo.webp"
+    },
+    {
+      "id": "bird-rosy-faced-lovebird",
+      "category": "Pájaros",
+      "name": "Agapornis arlequín",
+      "nameEn": "Rosy-Faced Lovebird",
+      "location": [
+        "Plataformas"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "imageUrl": "asset:catalog/images/bird-rosy-faced-lovebird.webp"
+    },
+    {
+      "id": "bird-turquoise-isa-lovebird",
+      "category": "Pájaros",
+      "name": "Agapornis turquesa isabelino",
+      "nameEn": "Turquoise Isa Lovebird",
+      "location": [
+        "Bosque de roble espiritual"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "imageUrl": "asset:catalog/images/bird-turquoise-isa-lovebird.webp"
+    },
+    {
+      "id": "bird-yellow-peach-faced-lovebird",
+      "category": "Pájaros",
+      "name": "Agapornis cara anaranjada",
+      "nameEn": "Yellow Peach-Faced Lovebird",
+      "location": [
+        "Torre de cervatillo"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "imageUrl": "asset:catalog/images/bird-yellow-peach-faced-lovebird.webp"
+    },
+    {
+      "id": "bird-apple-green-opaline-lovebird",
+      "category": "Pájaros",
+      "name": "Agapornis brillante verde manzana",
+      "nameEn": "Apple Green Opaline Lovebird",
+      "location": [
+        "Isla del bosque"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": "Temporada de Gestión Fantástica",
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 1,
+      "imageUrl": "asset:catalog/images/bird-apple-green-opaline-lovebird.webp"
     }
   ]
 }

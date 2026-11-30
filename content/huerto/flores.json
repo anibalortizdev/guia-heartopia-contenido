@@ -1204,6 +1204,108 @@
           "imagen": "huerto/images/flores/geranio-luminiscente.webp"
         }
       ]
+    },
+    {
+      "id": "jacinto-de-agua",
+      "nombre": "Jacinto de agua",
+      "nivelSiembra": 3,
+      "precioSemilla": 30,
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "imagen": "huerto/images/flores/jacinto-de-agua.webp",
+      "variantes": [
+        {
+          "id": "jacinto-de-agua-roja",
+          "nombre": "Jacinto de agua roja",
+          "color": "roja",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 125,
+          "imagen": "huerto/images/flores/jacinto-de-agua.webp"
+        },
+        {
+          "id": "jacinto-de-agua-amarilla",
+          "nombre": "Jacinto de agua amarilla",
+          "color": "amarilla",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 125,
+          "imagen": "huerto/images/flores/jacinto-de-agua.webp"
+        },
+        {
+          "id": "jacinto-de-agua-blanca",
+          "nombre": "Jacinto de agua blanca",
+          "color": "blanca",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 125,
+          "imagen": "huerto/images/flores/jacinto-de-agua.webp"
+        },
+        {
+          "id": "jacinto-de-agua-naranja",
+          "nombre": "Jacinto de agua naranja",
+          "color": "naranja",
+          "origen": "cruce",
+          "estrellas": 2,
+          "precioVenta": 190,
+          "imagen": "huerto/images/flores/jacinto-de-agua.webp"
+        },
+        {
+          "id": "jacinto-de-agua-rosada",
+          "nombre": "Jacinto de agua rosada",
+          "color": "rosada",
+          "origen": "cruce",
+          "estrellas": 2,
+          "precioVenta": 190,
+          "imagen": "huerto/images/flores/jacinto-de-agua.webp"
+        },
+        {
+          "id": "jacinto-de-agua-negra",
+          "nombre": "Jacinto de agua negra",
+          "color": "negra",
+          "origen": "cruce",
+          "estrellas": 3,
+          "precioVenta": 250,
+          "imagen": "huerto/images/flores/jacinto-de-agua.webp"
+        },
+        {
+          "id": "jacinto-de-agua-durazno",
+          "nombre": "Jacinto de agua durazno",
+          "color": "durazno",
+          "origen": "cruce",
+          "estrellas": 3,
+          "precioVenta": 250,
+          "imagen": "huerto/images/flores/jacinto-de-agua.webp"
+        },
+        {
+          "id": "jacinto-de-agua-morada",
+          "nombre": "Jacinto de agua morada",
+          "color": "morada",
+          "origen": "cruce",
+          "estrellas": 4,
+          "precioVenta": 315,
+          "imagen": "huerto/images/flores/jacinto-de-agua.webp"
+        },
+        {
+          "id": "jacinto-de-agua-azul",
+          "nombre": "Jacinto de agua azul",
+          "color": "azul",
+          "origen": "cruce",
+          "estrellas": 4,
+          "precioVenta": 315,
+          "imagen": "huerto/images/flores/jacinto-de-agua.webp"
+        },
+        {
+          "id": "jacinto-de-agua-selene",
+          "nombre": "Jacinto de agua selene",
+          "color": "selene",
+          "origen": "cruce",
+          "estrellas": 5,
+          "precioVenta": 500,
+          "imagen": "huerto/images/flores/jacinto-de-agua.webp"
+        }
+      ],
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia. Imagen genérica para las 10 variantes de color."
     }
   ]
 }

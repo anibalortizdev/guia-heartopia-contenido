@@ -8763,6 +8763,779 @@
       "evento": "Truco o trato",
       "certificable": false,
       "imagen": "cocina/images/tarta-de-calabaza-risuena.webp"
+    },
+    {
+      "id": "ensalada-caprese",
+      "nombre": "Ensalada caprese",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        35,
+        42,
+        49,
+        56,
+        70
+      ],
+      "precioVentaEstrellas": [
+        340,
+        510,
+        680,
+        1360,
+        2720
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "tomate",
+          "nombre": "Tomate"
+        },
+        {
+          "nombre": "Queso"
+        },
+        {
+          "idSiembra": "brocoli",
+          "nombre": "Brócoli"
+        },
+        {
+          "nombre": "Aceite de oliva selecto"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/ensalada-caprese.webp"
+    },
+    {
+      "id": "estofado-de-res-en-salsa-roja",
+      "nombre": "Estofado de res en salsa roja",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        55,
+        66,
+        77,
+        88,
+        110
+      ],
+      "precioVentaEstrellas": [
+        560,
+        840,
+        1120,
+        2240,
+        4480
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Carne"
+        },
+        {
+          "idSiembra": "zanahoria",
+          "nombre": "Zanahoria"
+        },
+        {
+          "idSiembra": "brocoli",
+          "nombre": "Brócoli"
+        },
+        {
+          "nombre": "Aceite de oliva selecto"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/estofado-de-res-en-salsa-roja.webp"
+    },
+    {
+      "id": "mont-blanc-de-calabaza",
+      "nombre": "Mont Blanc de calabaza",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        40,
+        48,
+        56,
+        64,
+        80
+      ],
+      "precioVentaEstrellas": [
+        410,
+        615,
+        820,
+        1640,
+        3280
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "calabaza",
+          "nombre": "Calabaza",
+          "cantidad": 2
+        },
+        {
+          "nombre": "Queso"
+        },
+        {
+          "nombre": "Mantequilla"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/mont-blanc-de-calabaza.webp"
+    },
+    {
+      "id": "crepe-clasica",
+      "nombre": "Crepe clásica",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        65,
+        78,
+        91,
+        104,
+        130
+      ],
+      "precioVentaEstrellas": [
+        640,
+        960,
+        1280,
+        2560,
+        5120
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo"
+        },
+        {
+          "nombre": "Mantequilla"
+        },
+        {
+          "nombre": "Leche"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/crepe-clasica.webp"
+    },
+    {
+      "id": "crepe-de-matcha",
+      "nombre": "Crepe de matcha",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        85,
+        102,
+        119,
+        136,
+        170
+      ],
+      "precioVentaEstrellas": [
+        840,
+        1260,
+        1680,
+        3360,
+        6720
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo"
+        },
+        {
+          "nombre": "Mantequilla"
+        },
+        {
+          "nombre": "Leche"
+        },
+        {
+          "nombre": "Polvo de matcha"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/crepe-de-matcha.webp"
+    },
+    {
+      "id": "crepe-de-chocolate",
+      "nombre": "Crepe de chocolate",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        90,
+        108,
+        126,
+        144,
+        180
+      ],
+      "precioVentaEstrellas": [
+        920,
+        1380,
+        1840,
+        3680,
+        7360
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo"
+        },
+        {
+          "nombre": "Mantequilla"
+        },
+        {
+          "nombre": "Leche"
+        },
+        {
+          "nombre": "Grano de cacao"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/crepe-de-chocolate.webp"
+    },
+    {
+      "id": "crepe-de-mandarina",
+      "nombre": "Crepe de mandarina",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        65,
+        78,
+        91,
+        104,
+        130
+      ],
+      "precioVentaEstrellas": [
+        640,
+        960,
+        1280,
+        2560,
+        5120
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo"
+        },
+        {
+          "nombre": "Mantequilla"
+        },
+        {
+          "nombre": "Leche"
+        },
+        {
+          "nombre": "Mandarina"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/crepe-de-mandarina.webp"
+    },
+    {
+      "id": "crepe-de-fresa",
+      "nombre": "Crepe de fresa",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        960,
+        1440,
+        1920,
+        3840,
+        7680
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo"
+        },
+        {
+          "nombre": "Mantequilla"
+        },
+        {
+          "nombre": "Leche"
+        },
+        {
+          "idSiembra": "fresa",
+          "nombre": "Fresa"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/crepe-de-fresa.webp"
+    },
+    {
+      "id": "churros-clasicos",
+      "nombre": "Churros clásicos",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        75,
+        90,
+        105,
+        120,
+        150
+      ],
+      "precioVentaEstrellas": [
+        740,
+        1110,
+        1480,
+        2960,
+        5920
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo"
+        },
+        {
+          "nombre": "Leche"
+        },
+        {
+          "nombre": "Aceite comestible"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/churros-clasicos.webp"
+    },
+    {
+      "id": "churros-con-salsa-de-chocolate",
+      "nombre": "Churros con salsa de chocolate",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        1870,
+        2805,
+        3740,
+        7480,
+        14960
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo"
+        },
+        {
+          "nombre": "Leche"
+        },
+        {
+          "nombre": "Aceite comestible"
+        },
+        {
+          "idReceta": "salsa-de-chocolate",
+          "nombre": "Salsa de chocolate"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/churros-con-salsa-de-chocolate.webp"
+    },
+    {
+      "id": "churros-de-matcha",
+      "nombre": "Churros de matcha",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        75,
+        90,
+        105,
+        120,
+        150
+      ],
+      "precioVentaEstrellas": [
+        740,
+        1110,
+        1480,
+        2960,
+        5920
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo"
+        },
+        {
+          "nombre": "Leche"
+        },
+        {
+          "nombre": "Aceite comestible"
+        },
+        {
+          "nombre": "Polvo de matcha"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/churros-de-matcha.webp"
+    },
+    {
+      "id": "churros-con-salsa-de-fresa",
+      "nombre": "Churros con salsa de fresa",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        2050,
+        3075,
+        4100,
+        8200,
+        16400
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo"
+        },
+        {
+          "nombre": "Leche"
+        },
+        {
+          "nombre": "Aceite comestible"
+        },
+        {
+          "idReceta": "mermelada-de-fresa",
+          "nombre": "Mermelada de fresa"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/churros-con-salsa-de-fresa.webp"
+    },
+    {
+      "id": "churros-con-salsa-de-pina",
+      "nombre": "Churros con salsa de piña",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        75,
+        90,
+        105,
+        120,
+        150
+      ],
+      "precioVentaEstrellas": [
+        750,
+        1125,
+        1500,
+        3000,
+        6000
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo"
+        },
+        {
+          "nombre": "Leche"
+        },
+        {
+          "nombre": "Aceite comestible"
+        },
+        {
+          "idReceta": "mermelada-de-pina",
+          "nombre": "Mermelada de piña"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/churros-con-salsa-de-pina.webp"
+    },
+    {
+      "id": "churros-con-salsa-de-uva",
+      "nombre": "Churros con salsa de uva",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        2490,
+        3735,
+        4980,
+        9960,
+        19920
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo"
+        },
+        {
+          "nombre": "Leche"
+        },
+        {
+          "nombre": "Aceite comestible"
+        },
+        {
+          "idReceta": "mermelada-de-uva",
+          "nombre": "Mermelada de uva"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/churros-con-salsa-de-uva.webp"
+    },
+    {
+      "id": "te-negro-caliente-con-frutas",
+      "nombre": "Té negro caliente con frutas",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        65,
+        78,
+        91,
+        104,
+        130
+      ],
+      "precioVentaEstrellas": [
+        640,
+        960,
+        1280,
+        2560,
+        5120
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "hoja-de-te",
+          "nombre": "Hojas de té"
+        },
+        {
+          "elegir": 10,
+          "opciones": [
+            {
+              "nombre": "Manzana"
+            },
+            {
+              "nombre": "Aguacate"
+            },
+            {
+              "nombre": "Arándano"
+            },
+            {
+              "nombre": "Uchuva"
+            },
+            {
+              "nombre": "Uva"
+            },
+            {
+              "nombre": "Mandarina"
+            },
+            {
+              "nombre": "Piña"
+            },
+            {
+              "nombre": "Frambuesa"
+            },
+            {
+              "nombre": "Carambola"
+            },
+            {
+              "nombre": "Fresa"
+            }
+          ]
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/te-negro-caliente-con-frutas.webp"
+    },
+    {
+      "id": "te-negro-caliente-con-mandarina",
+      "nombre": "Té negro caliente con mandarina",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        70,
+        84,
+        98,
+        112,
+        140
+      ],
+      "precioVentaEstrellas": [
+        690,
+        1035,
+        1380,
+        2760,
+        5520
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Mandarina",
+          "cantidad": 2
+        },
+        {
+          "idSiembra": "hoja-de-te",
+          "nombre": "Hojas de té"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/te-negro-caliente-con-mandarina.webp"
+    },
+    {
+      "id": "te-negro-caliente-con-frutos-rojos",
+      "nombre": "Té negro caliente con frutos rojos",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        65,
+        78,
+        91,
+        104,
+        130
+      ],
+      "precioVentaEstrellas": [
+        660,
+        990,
+        1320,
+        2640,
+        5280
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Arándano"
+        },
+        {
+          "nombre": "Frambuesa"
+        },
+        {
+          "idSiembra": "hoja-de-te",
+          "nombre": "Hojas de té"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/te-negro-caliente-con-frutos-rojos.webp"
+    },
+    {
+      "id": "te-negro-caliente-con-manzana",
+      "nombre": "Té negro caliente con manzana",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        70,
+        84,
+        98,
+        112,
+        140
+      ],
+      "precioVentaEstrellas": [
+        690,
+        1035,
+        1380,
+        2760,
+        5520
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Manzana",
+          "cantidad": 2
+        },
+        {
+          "idSiembra": "hoja-de-te",
+          "nombre": "Hojas de té"
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/te-negro-caliente-con-manzana.webp"
+    },
+    {
+      "id": "combo-festivo-fantastico",
+      "nombre": "Combo festivo fantástico",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        60,
+        72,
+        84,
+        96,
+        120
+      ],
+      "precioVentaEstrellas": [
+        2030,
+        3045,
+        4060,
+        8120,
+        16240
+      ],
+      "ingredientes": [
+        {
+          "idReceta": "ensalada-caprese",
+          "nombre": "Ensalada caprese"
+        },
+        {
+          "idReceta": "estofado-de-res-en-salsa-roja",
+          "nombre": "Estofado de res en salsa roja"
+        },
+        {
+          "idReceta": "mont-blanc-de-calabaza",
+          "nombre": "Mont Blanc de calabaza"
+        },
+        {
+          "elegir": 4,
+          "opciones": [
+            {
+              "idReceta": "te-negro-caliente-con-manzana",
+              "nombre": "Té negro caliente con manzana"
+            },
+            {
+              "idReceta": "te-negro-caliente-con-frutos-rojos",
+              "nombre": "Té negro caliente con frutos rojos"
+            },
+            {
+              "idReceta": "te-negro-caliente-con-frutas",
+              "nombre": "Té negro caliente con frutas"
+            },
+            {
+              "idReceta": "te-negro-caliente-con-mandarina",
+              "nombre": "Té negro caliente con mandarina"
+            }
+          ]
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Temporada de Gestión Fantástica",
+      "certificable": false,
+      "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/combo-festivo-fantastico.webp"
     }
   ]
 }
