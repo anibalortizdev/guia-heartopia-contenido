@@ -4237,6 +4237,54 @@
       "minAppVersionCode": 37
     },
     {
+      "path": "comunidad/header_comunidad.jpg",
+      "size": 65906,
+      "sha256": "125470b0c7e2e359293a7cb93770d44b0cf60773527ba2552f0e67b8121541c6",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "comunidad/header_comunidad_dark.jpg",
+      "size": 71424,
+      "sha256": "fc014a8073558ee405a29fe3d8af958aa6e8a7b431676dbc9db4ae71e1691ce7",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "comunidad/calendario_prado.jpg",
+      "size": 243006,
+      "sha256": "24fe4caf5a90b3c9bff80a19a89a1922d9a173017875895c3f1e723ca874aee2",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "comunidad/calendario_ventana.jpg",
+      "size": 193249,
+      "sha256": "b07e995bb3e72fa5dade3051b7a81ab574e853f6ea8359a433256c39351acc4f",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "comunidad/calendario_noche.jpg",
+      "size": 74106,
+      "sha256": "8abf857da5119e56169183da9adc30c5529663fa1553c678252088ca69f39642",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "comunidad/fondo_arcoiris.jpg",
+      "size": 207013,
+      "sha256": "0abcfae3cbcefc44208e57b51f09e3c50e9815f248c6bb20b904be23c66fdad0",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "comunidad/fondo_balcon.jpg",
+      "size": 256296,
+      "sha256": "83b181919a9c0c4450b007ea675d98a94c723b03f1505fc19e33f5a1cd1d72b3",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "comunidad/fondo_lectura.jpg",
+      "size": 246055,
+      "sha256": "c077c8be33777b9a54e6a7a8d06017a568a658514837b38d7923834aed3bdc1b",
+      "minAppVersionCode": 44
+    },
+    {
       "path": "huerto/flores.json",
       "size": 39317,
       "sha256": "94d08b3636d7f574315d99527a17a0219bbe185dfbfa568fd896cfd76a6c9935",
