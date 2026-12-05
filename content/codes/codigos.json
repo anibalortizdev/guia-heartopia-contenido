@@ -1,5 +1,26 @@
 [
   {
+    "code": "WHIMSY12",
+    "recompensa": "Cristales Lunares ×300",
+    "fechaInicio": "2026-12-05",
+    "fechaVencimiento": "2027-01-03",
+    "fuente": "Código Heartopia WHIMSY12. Válido hasta 3 ene 2027 a las 16:59 (UTC-5) / 18:59 (Chile)."
+  },
+  {
+    "code": "MANAGE1205",
+    "recompensa": "Cristales Lunares ×100",
+    "fechaInicio": "2026-12-05",
+    "fechaVencimiento": "2027-01-03",
+    "fuente": "Código Heartopia MANAGE1205. Válido hasta 3 ene 2027 a las 16:59 (UTC-5) / 18:59 (Chile)."
+  },
+  {
+    "code": "HATOWINTER",
+    "recompensa": "Cristales Lunares ×100",
+    "fechaInicio": "2026-12-05",
+    "fechaVencimiento": "2027-01-03",
+    "fuente": "Código Heartopia HATOWINTER. Válido hasta 3 ene 2027 a las 16:59 (UTC-5) / 18:59 (Chile)."
+  },
+  {
     "code": "BESTWISH26",
     "recompensa": "Cristales Lunares ×100",
     "fechaInicio": "2026-12-02",
