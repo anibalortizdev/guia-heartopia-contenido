@@ -1,12 +1,12 @@
 {
-  "contentVersion": 35,
+  "contentVersion": 36,
   "minAppVersionCode": 36,
-  "publishedOn": "2026-12-07",
+  "publishedOn": "2026-12-12",
   "files": [
     {
       "path": "calendar/clima.json",
-      "size": 757806,
-      "sha256": "4372ad93c97e2e1d121dc489c21f71c4b046ad0d7b6bf19eac3a2c7b001421ca",
+      "size": 756388,
+      "sha256": "b868b1e5afc0c43dec592780351a5a0956c297fdea6dc9c6327a9bfb3c3b4bf4",
       "minAppVersionCode": 54
     },
     {
