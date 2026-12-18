@@ -1,18 +1,23 @@
 {
-  "contentVersion": 37,
+  "contentVersion": 38,
   "minAppVersionCode": 36,
-  "publishedOn": "2026-12-14",
+  "publishedOn": "2026-12-18",
   "files": [
     {
       "path": "calendar/clima.json",
-      "size": 756388,
-      "sha256": "b868b1e5afc0c43dec592780351a5a0956c297fdea6dc9c6327a9bfb3c3b4bf4",
+      "size": 747061,
+      "sha256": "4fd1563b86f8ac0e8dc8c12b640fb1781ae5fc991e514854ba33eb5631be3467",
       "minAppVersionCode": 54
     },
     {
       "path": "calendar/eventos.json",
       "size": 2648,
       "sha256": "8acb6059bde86713af9a7bc10d5e18e9d4e12722f3ce0c3405cfd1e65faf45f1"
+    },
+    {
+      "path": "calendar/liuliu-fluorita.json",
+      "size": 3246,
+      "sha256": "0e695a50435394c9781906b0d6bba79d31d978d78c847fbcf6d029c3d0d1339f"
     },
     {
       "path": "catalog/CREDITOS.md",
