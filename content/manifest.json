@@ -1,7 +1,7 @@
 {
-  "contentVersion": 39,
+  "contentVersion": 40,
   "minAppVersionCode": 36,
-  "publishedOn": "2026-12-19",
+  "publishedOn": "2026-12-20",
   "files": [
     {
       "path": "calendar/clima.json",
@@ -11,8 +11,8 @@
     },
     {
       "path": "calendar/eventos.json",
-      "size": 2648,
-      "sha256": "8acb6059bde86713af9a7bc10d5e18e9d4e12722f3ce0c3405cfd1e65faf45f1"
+      "size": 6924,
+      "sha256": "b8994123a12435ecc662d9ebc14730ca39e9909d0bfcf3aaae45b5ce404c5f96"
     },
     {
       "path": "calendar/liuliu-fluorita.json",

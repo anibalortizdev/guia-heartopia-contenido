@@ -97,11 +97,189 @@
       "fin": "2026-11-28T05:59"
     },
     {
+      "id": "peces-multicolores",
+      "tipo": "aficion",
+      "temporadaId": "gestion-fantastica",
+      "categoria": "pesca",
+      "nombre": "Evento de peces multicolores",
+      "repeticion": "semanal",
+      "dias": [
+        "lun",
+        "mar",
+        "mie",
+        "jue",
+        "vie"
+      ],
+      "horas": [
+        "18:00"
+      ],
+      "duracionMin": 30,
+      "avisoMinAntes": 15,
+      "inicio": "2026-12-26T06:00",
+      "fin": "2027-01-30T05:00"
+    },
+    {
+      "id": "peces-multicolores-especial",
+      "tipo": "aficion",
+      "temporadaId": "gestion-fantastica",
+      "categoria": "pesca",
+      "nombre": "Evento especial de peces multicolores",
+      "repeticion": "semanal",
+      "dias": [
+        "sab",
+        "dom"
+      ],
+      "horas": [
+        "18:00"
+      ],
+      "duracionMin": 30,
+      "avisoMinAntes": 15,
+      "inicio": "2026-12-26T06:00",
+      "fin": "2027-01-30T05:00"
+    },
+    {
+      "id": "bichos-nombrix",
+      "tipo": "aficion",
+      "temporadaId": "gestion-fantastica",
+      "categoria": "insectos",
+      "nombre": "Evento de bichos nombrix",
+      "repeticion": "semanal",
+      "dias": [
+        "lun",
+        "mar",
+        "mie",
+        "jue",
+        "vie"
+      ],
+      "horas": [
+        "13:00"
+      ],
+      "duracionMin": 30,
+      "avisoMinAntes": 15,
+      "inicio": "2027-01-02T06:00",
+      "fin": "2027-01-30T05:00"
+    },
+    {
+      "id": "bichos-nombrix-especial",
+      "tipo": "aficion",
+      "temporadaId": "gestion-fantastica",
+      "categoria": "insectos",
+      "nombre": "Evento especial de bichos nombrix",
+      "repeticion": "semanal",
+      "dias": [
+        "sab",
+        "dom"
+      ],
+      "horas": [
+        "13:00"
+      ],
+      "duracionMin": 30,
+      "avisoMinAntes": 15,
+      "inicio": "2027-01-02T06:00",
+      "fin": "2027-01-30T05:00"
+    },
+    {
+      "id": "loros-multicolores",
+      "tipo": "aficion",
+      "temporadaId": "gestion-fantastica",
+      "categoria": "aves",
+      "nombre": "Evento de loros multicolores",
+      "repeticion": "semanal",
+      "dias": [
+        "lun",
+        "mar",
+        "mie",
+        "jue",
+        "vie"
+      ],
+      "horas": [
+        "16:00"
+      ],
+      "duracionMin": 30,
+      "avisoMinAntes": 15,
+      "inicio": "2027-01-09T06:00",
+      "fin": "2027-01-30T05:00"
+    },
+    {
+      "id": "loros-multicolores-especial",
+      "tipo": "aficion",
+      "temporadaId": "gestion-fantastica",
+      "categoria": "aves",
+      "nombre": "Evento especial de loros multicolores",
+      "repeticion": "semanal",
+      "dias": [
+        "sab",
+        "dom"
+      ],
+      "horas": [
+        "16:00"
+      ],
+      "duracionMin": 30,
+      "avisoMinAntes": 15,
+      "inicio": "2027-01-09T06:00",
+      "fin": "2027-01-30T05:00"
+    },
+    {
+      "id": "show-apertura",
+      "tipo": "aficion",
+      "temporadaId": "gestion-fantastica",
+      "categoria": "show",
+      "nombre": "Concierto de apertura",
+      "repeticion": "diaria",
+      "horas": [
+        "19:10"
+      ],
+      "duracionMin": 50,
+      "avisoMinAntes": 15,
+      "inicio": "2026-12-19T06:00",
+      "fin": "2026-12-26T06:00",
+      "tituloAviso": "Show de Atara",
+      "textoAviso": "En {min} min: concierto de apertura"
+    },
+    {
+      "id": "show-fin-de-semana",
+      "tipo": "aficion",
+      "temporadaId": "gestion-fantastica",
+      "categoria": "show",
+      "nombre": "Concierto de fin de semana",
+      "repeticion": "semanal",
+      "dias": [
+        "sab",
+        "dom"
+      ],
+      "horas": [
+        "19:10"
+      ],
+      "duracionMin": 50,
+      "avisoMinAntes": 15,
+      "inicio": "2026-12-26T06:00",
+      "fin": "2027-01-25T06:00",
+      "tituloAviso": "Show de Atara",
+      "textoAviso": "En {min} min: concierto de fin de semana"
+    },
+    {
+      "id": "show-clausura",
+      "tipo": "aficion",
+      "temporadaId": "gestion-fantastica",
+      "categoria": "show",
+      "nombre": "Concierto de clausura",
+      "repeticion": "diaria",
+      "horas": [
+        "19:10"
+      ],
+      "duracionMin": 50,
+      "avisoMinAntes": 15,
+      "inicio": "2027-01-25T06:00",
+      "fin": "2027-01-30T05:59",
+      "tituloAviso": "Show de Atara",
+      "textoAviso": "En {min} min: concierto de clausura"
+    },
+    {
       "id": "gestion-fantastica",
       "tipo": "temporada",
       "categoria": "temporada",
       "nombre": "Temporada de Gestión Fantástica",
-      "inicio": "2026-12-12T06:00",
+      "inicio": "2026-12-19T06:00",
       "fin": "2027-01-30T05:59"
     }
   ]
