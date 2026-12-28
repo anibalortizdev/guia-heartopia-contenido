@@ -2449,20 +2449,20 @@
     },
     {
       "path": "cocina/images/bebida-de-gato-momia.webp",
-      "size": 93320,
-      "sha256": "6d27bc89ef4341bfed428d4581fdde2f67247b2ca717a70e51b3ba124e80b611",
+      "size": 2628,
+      "sha256": "78d2daafa64bee3cd066e99575602616a022f72ea1320c62e731d8836fde067c",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/bebida-de-genio-con-vendas-blancas.webp",
-      "size": 91206,
-      "sha256": "eea8900397a83c3d5046d195f202441576bd355f820d0c4b28db58e8477ff0d2",
+      "size": 3266,
+      "sha256": "098c9f84f2799cab481b326c83bff9c91b433d6eb7267b85a6e72b7263e5b215",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/bebida-de-genio-con-vendas-negras.webp",
-      "size": 94728,
-      "sha256": "2b83ecd5a31fca0e8c778bab6db44dca76d664cca85e2af3ed26f29bb0994046",
+      "size": 2186,
+      "sha256": "a6a4ea3b2c9387f2f15e9c2f4c0281bf9d9929d1ed45beee9e8818cb70c2c471",
       "minAppVersionCode": 44
     },
     {
@@ -2701,8 +2701,8 @@
     },
     {
       "path": "cocina/images/chocolate-de-calabaza-etereo.webp",
-      "size": 140406,
-      "sha256": "34832f1100a48d6571303f054657ce15a86b6cdff0801ceff89c587e9b84625b",
+      "size": 5362,
+      "sha256": "1ce30712be64b169fea1442cb1e937b91e292c43363a48cd3c24b6e43f7e6dff",
       "minAppVersionCode": 44
     },
     {
@@ -2887,8 +2887,8 @@
     },
     {
       "path": "cocina/images/fideos-de-calabaza-con-queso-etereo.webp",
-      "size": 117238,
-      "sha256": "1484f98610ff6f026002c53b5e0bb0e692808f00237fd4071e949b6992b963c2",
+      "size": 6078,
+      "sha256": "f1ba5772f75cb4aa5aa159fe6768ee7672f6041da53cf8969cce3783e852c73f",
       "minAppVersionCode": 44
     },
     {
@@ -2917,8 +2917,8 @@
     },
     {
       "path": "cocina/images/galleta-de-gatito-de-calabaza.webp",
-      "size": 137138,
-      "sha256": "b5e70c2e278d1da143b263c63e66d00b592df8fee5e5146be955f9852c19c35a",
+      "size": 5754,
+      "sha256": "7ba5ab47b997099d8c9d4d0f18358d8cbf97f770f16e58f331ec61c594746625",
       "minAppVersionCode": 44
     },
     {
@@ -4057,8 +4057,8 @@
     },
     {
       "path": "cocina/images/tarta-de-calabaza-risuena.webp",
-      "size": 117060,
-      "sha256": "1b6c472017f21d0b5e1bd2cde2a7ebc2dc177992c4de66bb05c39acc56df1ac3",
+      "size": 5346,
+      "sha256": "6c8c60d471e13082842e740afe305b1d3ee30c4ca9602112475fc90135590fc6",
       "minAppVersionCode": 44
     },
     {
