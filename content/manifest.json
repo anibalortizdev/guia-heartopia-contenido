@@ -49,8 +49,8 @@
     },
     {
       "path": "catalog/images/bird-apple-green-opaline-lovebird.webp",
-      "size": 4692,
-      "sha256": "4b8ee55f33b57af2d83b54abc5ca83d212aa14f44a64363e023c6643eb98fe7a",
+      "size": 27428,
+      "sha256": "269e5d044392b85371352e98313f5f23b6056627d1d2dec564295719cc4cf960",
       "minAppVersionCode": 44
     },
     {
@@ -541,8 +541,8 @@
     },
     {
       "path": "catalog/images/bird-rosy-faced-lovebird.webp",
-      "size": 4746,
-      "sha256": "752f926b28f12b388e65390fdf240a941be742138a30401f294ccc2117b25e94",
+      "size": 27786,
+      "sha256": "4c4f94b041e760b48202e42908c83db17f3b337a82d6532dfec488e918f9d992",
       "minAppVersionCode": 44
     },
     {
@@ -601,8 +601,8 @@
     },
     {
       "path": "catalog/images/bird-sulphur-crested-cockatoo.webp",
-      "size": 3172,
-      "sha256": "99b78a7097895f571838fbc7d53abee52762f4251e73057e523fad8c78859d8e",
+      "size": 23116,
+      "sha256": "6a2190d65451719d8cccbac570bea9eb329ae69bb714d0fe0bb58dacd5902d69",
       "minAppVersionCode": 44
     },
     {
@@ -625,8 +625,8 @@
     },
     {
       "path": "catalog/images/bird-turquoise-isa-lovebird.webp",
-      "size": 4652,
-      "sha256": "b36eef9794b00b4402eeefc0d976db16f9eb7244f933b231941b8e745016d990",
+      "size": 27064,
+      "sha256": "ff0cc495df89b99264f3a5f7213257c3bcf7da51bdc55d103cc658c710d8eeb1",
       "minAppVersionCode": 44
     },
     {
@@ -739,8 +739,8 @@
     },
     {
       "path": "catalog/images/bird-yellow-peach-faced-lovebird.webp",
-      "size": 4882,
-      "sha256": "17a64cf3e7c8372f3b4a0277516b3a4d826aad2867bea97e3b06418252ea3114",
+      "size": 27768,
+      "sha256": "e5a5131fefe50abea1a56fe31bbbcc08d94f5e53526ca96b8e49bc03a6ad46d7",
       "minAppVersionCode": 44
     },
     {
@@ -1093,8 +1093,8 @@
     },
     {
       "path": "catalog/images/fish-golden-bristlenose-pleco.webp",
-      "size": 3984,
-      "sha256": "a7bb5fd474eb01e2c3e130c2f5412f5a2fffbb3e2073c39feb6adf46da05c313",
+      "size": 26360,
+      "sha256": "ad53c66f9909c2c11c81f39b28036cd152b421172a3d9118491aed6c1991e3c9",
       "minAppVersionCode": 44
     },
     {
@@ -1117,8 +1117,8 @@
     },
     {
       "path": "catalog/images/fish-golden-pink-guppy.webp",
-      "size": 4132,
-      "sha256": "1a7eecc2d0072d2b9fab5d8b8acbd734ab9a550fa650bb16279423a79803cc49",
+      "size": 26534,
+      "sha256": "8a8dff29b490ec5bc5d1681a9db147ee2f851b875fc21bd67bf1cac32eadc088",
       "minAppVersionCode": 44
     },
     {
@@ -1207,8 +1207,8 @@
     },
     {
       "path": "catalog/images/fish-longhorn-cowfish.webp",
-      "size": 4260,
-      "sha256": "40e4a1033c613e1432c55a6ca0991fa7ac2d229110f73cd0624b827bf33f3c27",
+      "size": 22732,
+      "sha256": "b59d12d41eb77e38d6aca1ac03bbfdfaccb7a22652f61d793af2d902a4a9c2d7",
       "minAppVersionCode": 44
     },
     {
@@ -1225,8 +1225,8 @@
     },
     {
       "path": "catalog/images/fish-medaka.webp",
-      "size": 3164,
-      "sha256": "1fad10e92f6dba05b5e3b20e4d2ca551996d0cb8a9116a38a8e8ebe542b59e6d",
+      "size": 21588,
+      "sha256": "6f8b91663f959323dd4ed60f683b8a4c3a39794fe3caa348aa352d6d6e03cb08",
       "minAppVersionCode": 44
     },
     {
@@ -1441,8 +1441,8 @@
     },
     {
       "path": "catalog/images/fish-sky-blue-ribbon-guppy.webp",
-      "size": 4204,
-      "sha256": "397edbcc6016c9a58c567c9a49b0de43387d9f3d7ef5fe6413ed70063d32c6a3",
+      "size": 26410,
+      "sha256": "16980a0c4a38d9a2e1281d3885dfe2e959b31881caaf9f6dd40449edfca6185f",
       "minAppVersionCode": 44
     },
     {
@@ -1825,8 +1825,8 @@
     },
     {
       "path": "catalog/images/insect-golden-tortoise-beetle.webp",
-      "size": 4210,
-      "sha256": "df1651b2a92a7b0529851e72f7d8d1d4777c9353160f4730b74537b0ab5611f6",
+      "size": 25210,
+      "sha256": "71175563ab030e5bebfbbd28408494b131aacc3f880386aaba9b9a7478faa316",
       "minAppVersionCode": 44
     },
     {
@@ -1921,8 +1921,8 @@
     },
     {
       "path": "catalog/images/insect-longan-lanternfly.webp",
-      "size": 4460,
-      "sha256": "c3e159f2143cc8d4be08f9191538ace914a6479f524a6c0b564353912a6fb524",
+      "size": 25702,
+      "sha256": "b1c54f842fbab514685e2449fcbf783053e0c6532e7376dc99fa3b0081099d61",
       "minAppVersionCode": 44
     },
     {
@@ -2005,8 +2005,8 @@
     },
     {
       "path": "catalog/images/insect-picasso-moth.webp",
-      "size": 4552,
-      "sha256": "3db4b1e9c42c1a4f1d1c4cb24db6d3cd4d43a84810786de9b3aec98a8c6c3f63",
+      "size": 24066,
+      "sha256": "1ed6f4fd93b9b73f3f5e32c77452a0e19f6b6fa839399e11cee96a524f7f6b3b",
       "minAppVersionCode": 44
     },
     {
@@ -2179,14 +2179,14 @@
     },
     {
       "path": "catalog/images/insect-venezuelan-poodle-moth.webp",
-      "size": 3598,
-      "sha256": "719d897841b4f0ec06862f222b61eba77777ae1563e60de22ae061140e9f0ada",
+      "size": 18172,
+      "sha256": "b446f5b1959253db0f341220ace6130a2646cfb8c2cd6fe9dc89778bb9992d55",
       "minAppVersionCode": 44
     },
     {
       "path": "catalog/images/insect-violin-beetle.webp",
-      "size": 4762,
-      "sha256": "2adc5a7d2d3ce445ffd1dd770cb4131a50c4146e4bb099a574340af298e0ccd7",
+      "size": 37316,
+      "sha256": "14d5229cbf6fd75726b0e0693fb52770f36b678166aa1512eb41db3d05270f2c",
       "minAppVersionCode": 44
     },
     {
@@ -2449,20 +2449,20 @@
     },
     {
       "path": "cocina/images/bebida-de-gato-momia.webp",
-      "size": 2628,
-      "sha256": "78d2daafa64bee3cd066e99575602616a022f72ea1320c62e731d8836fde067c",
+      "size": 14932,
+      "sha256": "e8f0c3a9d1920426d15813351cb93b991f6b849ad2265a73aba8157434a5b485",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/bebida-de-genio-con-vendas-blancas.webp",
-      "size": 3266,
-      "sha256": "098c9f84f2799cab481b326c83bff9c91b433d6eb7267b85a6e72b7263e5b215",
+      "size": 19392,
+      "sha256": "63214dc6f4b2ec46bdeed350d40004cb3b5897d4258746173f8adde399651635",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/bebida-de-genio-con-vendas-negras.webp",
-      "size": 2186,
-      "sha256": "a6a4ea3b2c9387f2f15e9c2f4c0281bf9d9929d1ed45beee9e8818cb70c2c471",
+      "size": 13862,
+      "sha256": "64708feb520b79abcda693f1bad5f5c205f3aa0245aff311329dad635cb4dc23",
       "minAppVersionCode": 44
     },
     {
@@ -2701,44 +2701,44 @@
     },
     {
       "path": "cocina/images/chocolate-de-calabaza-etereo.webp",
-      "size": 5362,
-      "sha256": "1ce30712be64b169fea1442cb1e937b91e292c43363a48cd3c24b6e43f7e6dff",
+      "size": 27388,
+      "sha256": "79c998107d4a2b5da31d5e1632b0ef65200d17e5cd3fe4b7ceb552237aa24e6f",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/churros-clasicos.webp",
-      "size": 5292,
-      "sha256": "0e2d2dcdd5d9865f924c9a4db42127492f03be152684cef71e9874cb0441a653",
+      "size": 24046,
+      "sha256": "668519add1a9086d042f4bb545f7a98392e8ae906a947246413e49e27c0ab11f",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/churros-con-salsa-de-chocolate.webp",
-      "size": 5788,
-      "sha256": "7754e2d6b62c7cc20a95bfe6492c38b524cc713723ed8effca1b5694990a7119",
+      "size": 32110,
+      "sha256": "9fbe8b68fc9841596f853ae0fbaa87db4537bcea3a360940b2019e921a68d163",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/churros-con-salsa-de-fresa.webp",
-      "size": 5334,
-      "sha256": "cf714a64a4d0482d40c0fc766541a31aa482cda2d135904e1e47e1093c5aff9c",
+      "size": 29882,
+      "sha256": "cddcf6b7c6f980bf0b13d036ac32265cc8cae993be409b86330880362281c62d",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/churros-con-salsa-de-pina.webp",
-      "size": 5488,
-      "sha256": "23bf195b7104deadc7c8493e518d679a942d7323af8c454062e54d32924bbf59",
+      "size": 30862,
+      "sha256": "b04c0300d503983c776155458c44ebef484fb520137b7efde1e3bded58eef314",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/churros-con-salsa-de-uva.webp",
-      "size": 5276,
-      "sha256": "aef0b84d830b12710d4e81541deb1e05564e6ad9ae4b42d0825fd164e94550cf",
+      "size": 30106,
+      "sha256": "ae596db129f18050a102fbe051e811ce84019a9fcde0cea60737f7192ba89f8c",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/churros-de-matcha.webp",
-      "size": 5408,
-      "sha256": "6317c67baa9f9e96d80fc5b6c33ef6ff2cf31661834e95908a4ea7695094fd0b",
+      "size": 31022,
+      "sha256": "2d21685426219c58793d71c23e76b4b6f475a91438c2409a2b1f1bcd9721225a",
       "minAppVersionCode": 44
     },
     {
@@ -2755,8 +2755,8 @@
     },
     {
       "path": "cocina/images/combo-festivo-fantastico.webp",
-      "size": 7902,
-      "sha256": "f692a963f3bb1f3c75d25ce8cb400253ba5dc34e713e78fb404d4ba9c8063942",
+      "size": 33470,
+      "sha256": "bcdbd50794d39178dbacf33226ea5d22bc761dd402c4b5db4446dcb3ee2ba22f",
       "minAppVersionCode": 44
     },
     {
@@ -2797,32 +2797,32 @@
     },
     {
       "path": "cocina/images/crepe-clasica.webp",
-      "size": 3664,
-      "sha256": "a58d31a4a4803643871c32c51acc871c4bd1628a84c86948f535704690af8d61",
+      "size": 19188,
+      "sha256": "1f48107c651a469d1e1759d61102c1486a286fe13936590304748d273862a6a6",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/crepe-de-chocolate.webp",
-      "size": 3742,
-      "sha256": "0c5709c273b509d4a3f1e6a04fbbd3a09f3df2e11540d491e4e646f1ac6bbb82",
+      "size": 19910,
+      "sha256": "8af172b97c0a62d5209f3fc38fafca7f01dddf231781465fad01c5e8d563bcab",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/crepe-de-fresa.webp",
-      "size": 4340,
-      "sha256": "66e6456d74a325241b2d0d2749fa2018484404f6d5b870f1cc85bbe32cf85d35",
+      "size": 21784,
+      "sha256": "3cba541b092f61c950c16e4cd421321200879cb43dfe2dd24c7ec4c8097a7306",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/crepe-de-mandarina.webp",
-      "size": 3930,
-      "sha256": "f4b444a8bb1121226accdddeb4636aff6ae65140f0bbf11863967d13d84884af",
+      "size": 20436,
+      "sha256": "9064ab71ca9ef6c11ae3d10f56393d51d867ebdd17a6287ce6c5542c215cf37e",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/crepe-de-matcha.webp",
-      "size": 3906,
-      "sha256": "fd5bf496338869af037e8a283341e91bfd2ca2cc79e9329be5b72be8d5f12342",
+      "size": 21094,
+      "sha256": "4876f61dc5efca99776e96b06b8fc681c1b929b342635cfafb9ba444dec7b65e",
       "minAppVersionCode": 44
     },
     {
@@ -2839,8 +2839,8 @@
     },
     {
       "path": "cocina/images/ensalada-caprese.webp",
-      "size": 4492,
-      "sha256": "85473ef16cd13ae52aad7ae7e5399b981f0cf20bd3d466321ba3bc6204fe1b0b",
+      "size": 21892,
+      "sha256": "e8a8e49d19176acae7691bfd4974ff6cbd631e0e60a973482cc48ab27c1e5a65",
       "minAppVersionCode": 44
     },
     {
@@ -2869,8 +2869,8 @@
     },
     {
       "path": "cocina/images/estofado-de-res-en-salsa-roja.webp",
-      "size": 5734,
-      "sha256": "9f82ae510f130008a50e5dd194df5949dcecbfdfd0eda8a752c43c7b6bd26caf",
+      "size": 26500,
+      "sha256": "fc71672e2c72b054f409530d78ce7bb33a2d4309ee0aedd8ed07ff1d8cd0a19c",
       "minAppVersionCode": 44
     },
     {
@@ -2887,8 +2887,8 @@
     },
     {
       "path": "cocina/images/fideos-de-calabaza-con-queso-etereo.webp",
-      "size": 6078,
-      "sha256": "f1ba5772f75cb4aa5aa159fe6768ee7672f6041da53cf8969cce3783e852c73f",
+      "size": 27504,
+      "sha256": "f035324b74453c7f6acba43a60a35b055b41cc21d9a81224e031e420c1394462",
       "minAppVersionCode": 44
     },
     {
@@ -2917,8 +2917,8 @@
     },
     {
       "path": "cocina/images/galleta-de-gatito-de-calabaza.webp",
-      "size": 5754,
-      "sha256": "7ba5ab47b997099d8c9d4d0f18358d8cbf97f770f16e58f331ec61c594746625",
+      "size": 26566,
+      "sha256": "34273c1103553718b9d94765ed3f646f1914b39bede7cf13aea8821e50aa9b07",
       "minAppVersionCode": 44
     },
     {
@@ -3559,8 +3559,8 @@
     },
     {
       "path": "cocina/images/mont-blanc-de-calabaza.webp",
-      "size": 5614,
-      "sha256": "60a08b394a29b1cd7d877b666e9e80beb186bd5e1ad73255e3c67fc83306d671",
+      "size": 31872,
+      "sha256": "3ad1adff0430d240fc935025a72dc88447217c96f18d657b05cf0f4b894c0bb7",
       "minAppVersionCode": 44
     },
     {
@@ -3613,8 +3613,8 @@
     },
     {
       "path": "cocina/images/pastel-applejack.webp",
-      "size": 4564,
-      "sha256": "bf197ee71b1d39d76143d4a1bb5efd473fcd460ad79c8adef9ae027ffb309a58",
+      "size": 23310,
+      "sha256": "72a777c682cae414d03df4d1d31e1ec9c7dea6ab889ce1e4ed7394471dfeee45",
       "minAppVersionCode": 44
     },
     {
@@ -3703,32 +3703,32 @@
     },
     {
       "path": "cocina/images/pastel-fluttershy.webp",
-      "size": 4982,
-      "sha256": "de589d3fa9b70f40af865072fecb5223f86cad304fe1106e75808d56299d8756",
+      "size": 24978,
+      "sha256": "f8c3cc418dc6a528d3cd4f8aad0728aad14a1e264407542123efd346c79ccf4b",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/pastel-pinkie-pie.webp",
-      "size": 6828,
-      "sha256": "11ba84dda469f227657d8534e12b16f78f22899507b8b502119c3a14b1d51de9",
+      "size": 27524,
+      "sha256": "85f39670d6c6c66a4fa88e11be99962102db35ed866066f5c6be9a62c190e484",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/pastel-rainbow-dash.webp",
-      "size": 5192,
-      "sha256": "d90e68545b0918dc6621d59c551cc28ab3b290f9a4505333fbb39fe1d7a3abf5",
+      "size": 25836,
+      "sha256": "966c3c6f04829e7f0067623986ec72757fce2de208724b7afdfb0d979644cc98",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/pastel-rarity.webp",
-      "size": 4818,
-      "sha256": "d0670a08e646e6d2766d1ae1f4c88999b58a33873f9bfe0d374c358f3caa8238",
+      "size": 24064,
+      "sha256": "75b80359c1251f8c3bdfddbe61fd674f4db17a3110f239a209cbeeafc9acc512",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/pastel-twilight-sparkle.webp",
-      "size": 5464,
-      "sha256": "26da145dc8ba2c6312e71ddd9e47685678b2e21f0b10c45821298e45fe64b901",
+      "size": 27210,
+      "sha256": "517cb041eaa70e29787fd7ab2c688b83519a6c1466a4ed44fd92786b9e5dd013",
       "minAppVersionCode": 44
     },
     {
@@ -4057,8 +4057,8 @@
     },
     {
       "path": "cocina/images/tarta-de-calabaza-risuena.webp",
-      "size": 5346,
-      "sha256": "6c8c60d471e13082842e740afe305b1d3ee30c4ca9602112475fc90135590fc6",
+      "size": 28976,
+      "sha256": "3afb8797dec5892a56f4f1a5824694a858a13db105a294171309080c506c67b8",
       "minAppVersionCode": 44
     },
     {
@@ -4111,26 +4111,26 @@
     },
     {
       "path": "cocina/images/te-negro-caliente-con-frutas.webp",
-      "size": 4496,
-      "sha256": "cbdeb45e457694527555c092550cd5c263d6d1a698b75f6ddc73fc602e807dcb",
+      "size": 23618,
+      "sha256": "0511853f7fde5e4f3864252861ba8347810a46b9407787a552995ed7372b8d1f",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/te-negro-caliente-con-frutos-rojos.webp",
-      "size": 6206,
-      "sha256": "51743e2aad3ec71621dbf815803b7de5382ebd1b6b629ff8f0e4c8dc73945c4f",
+      "size": 29086,
+      "sha256": "b750da514bf0de3dd88c0ca0032dc338e4cd36d9847c8f8aea96e8c914550bf7",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/te-negro-caliente-con-mandarina.webp",
-      "size": 5316,
-      "sha256": "71a370d6c1dc7548136627ae3bf5b3d1cf10e6b5cd7962a05c64dc4a15057669",
+      "size": 26122,
+      "sha256": "65493a4209694da42a0f5e17fba4305cd9ccb53261190d50cca90f573bb410ad",
       "minAppVersionCode": 44
     },
     {
       "path": "cocina/images/te-negro-caliente-con-manzana.webp",
-      "size": 5766,
-      "sha256": "925b83c5f077bdd6091cdc3edd8c162c1340e7f692a974fa67a5d5d43d394fd9",
+      "size": 27430,
+      "sha256": "c732d008a499eae1d5de0da5bb49aa30326505bcfeb8e07c079db01847c5a83c",
       "minAppVersionCode": 44
     },
     {
