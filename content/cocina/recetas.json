@@ -9536,6 +9536,1466 @@
       "certificable": false,
       "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
       "imagen": "cocina/images/combo-festivo-fantastico.webp"
+    },
+    {
+      "id": "pastel conmemorativo del festival de construcción copa del castor",
+      "nombre": "Pastel conmemorativo del Festival de construcción \"Copa del Castor\"",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        60,
+        72,
+        84,
+        96,
+        120
+      ],
+      "precioVentaEstrellas": [
+        690,
+        1035,
+        1380,
+        2760,
+        5520
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Álbum de Recuerdos del Pueblo",
+      "certificable": false,
+      "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/pastel conmemorativo del festival de construcción copa del castor.webp"
+    },
+    {
+      "id": "filete wellington",
+      "nombre": "Filete Wellington",
+      "nivelCocina": 14,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        1790,
+        2685,
+        3580,
+        7160,
+        14320
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Carne",
+          "cantidad": 1
+        },
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 1
+        },
+        {
+          "idSiembra": "limon",
+          "nombre": "Limón",
+          "cantidad": 1
+        },
+        {
+          "idSiembra": "cebolla",
+          "nombre": "Cebolla",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/filete wellington.webp"
+    },
+    {
+      "id": "macarrón de arándanos",
+      "nombre": "Macarrón de arándanos",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        60,
+        72,
+        84,
+        96,
+        120
+      ],
+      "precioVentaEstrellas": [
+        680,
+        1020,
+        1360,
+        2720,
+        5440
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Arándanos",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/macarrón de arándanos.webp"
+    },
+    {
+      "id": "torre de macarrón de arándanos",
+      "nombre": "Torre de macarrón de arándanos",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        70,
+        84,
+        98,
+        112,
+        140
+      ],
+      "precioVentaEstrellas": [
+        2300,
+        3450,
+        4600,
+        9200,
+        18400
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Macarrón de arándanos",
+          "cantidad": 3
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/torre de macarrón de arándanos.webp"
+    },
+    {
+      "id": "tostada de arándano",
+      "nombre": "Tostada de arándano",
+      "nivelCocina": 4,
+      "energiaEstrellas": [
+        90,
+        108,
+        126,
+        144,
+        180
+      ],
+      "precioVentaEstrellas": [
+        910,
+        1365,
+        1820,
+        3640,
+        7280
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 2
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Arándanos",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 120 · Experto: 360 · Maestro: 720 veces",
+      "imagen": "cocina/images/tostada de arándano.webp"
+    },
+    {
+      "id": "pastel conmemorativo de búsqueda de ballenas",
+      "nombre": "Pastel conmemorativo de Búsqueda de ballenas",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        60,
+        72,
+        84,
+        96,
+        120
+      ],
+      "precioVentaEstrellas": [
+        690,
+        1035,
+        1380,
+        2760,
+        5520
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Álbum de Recuerdos del Pueblo",
+      "certificable": false,
+      "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/pastel conmemorativo de búsqueda de ballenas.webp"
+    },
+    {
+      "id": "mermelada de cereza",
+      "nombre": "Mermelada de cereza",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        2210,
+        3315,
+        4420,
+        8840,
+        17680
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "cereza",
+          "nombre": "Cereza",
+          "cantidad": 4
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 160 · Experto: 480 · Maestro: 960 veces",
+      "imagen": "cocina/images/mermelada de cereza.webp"
+    },
+    {
+      "id": "macarrón de cereza",
+      "nombre": "Macarrón de cereza",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        1180,
+        1770,
+        2360,
+        4720,
+        9440
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "idSiembra": "cereza",
+          "nombre": "Cereza",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/macarrón de cereza.webp"
+    },
+    {
+      "id": "torre de macarrón de cereza",
+      "nombre": "Torre de macarrón de cereza",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        3800,
+        5700,
+        7600,
+        15200,
+        30400
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Macarrón de cereza",
+          "cantidad": 3
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/torre de macarrón de cereza.webp"
+    },
+    {
+      "id": "tostada de café",
+      "nombre": "Tostada de café",
+      "nivelCocina": 4,
+      "energiaEstrellas": [
+        90,
+        108,
+        126,
+        144,
+        180
+      ],
+      "precioVentaEstrellas": [
+        930,
+        1395,
+        1860,
+        3720,
+        7440
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 2
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Grano de café",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 120 · Experto: 360 · Maestro: 720 veces",
+      "imagen": "cocina/images/tostada de café.webp"
+    },
+    {
+      "id": "pastel conmemorativo de sombras oníricas",
+      "nombre": "Pastel conmemorativo de Sombras oníricas",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        60,
+        72,
+        84,
+        96,
+        120
+      ],
+      "precioVentaEstrellas": [
+        690,
+        1035,
+        1380,
+        2760,
+        5520
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Álbum de Recuerdos del Pueblo",
+      "certificable": false,
+      "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/pastel conmemorativo de sombras oníricas.webp"
+    },
+    {
+      "id": "pastel conmemorativo de eco ancestral",
+      "nombre": "Pastel conmemorativo de Eco ancestral",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        60,
+        72,
+        84,
+        96,
+        120
+      ],
+      "precioVentaEstrellas": [
+        690,
+        1035,
+        1380,
+        2760,
+        5520
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Álbum de Recuerdos del Pueblo",
+      "certificable": false,
+      "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/pastel conmemorativo de eco ancestral.webp"
+    },
+    {
+      "id": "macarrón de uva",
+      "nombre": "Macarrón de uva",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        1120,
+        1680,
+        2240,
+        4480,
+        8960
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "idSiembra": "uva",
+          "nombre": "Uva",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/macarrón de uva.webp"
+    },
+    {
+      "id": "torre de macarrón de uva",
+      "nombre": "Torre de macarrón de uva",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        3620,
+        5430,
+        7240,
+        14480,
+        28960
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Macarrón de uva",
+          "cantidad": 3
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/torre de macarrón de uva.webp"
+    },
+    {
+      "id": "mermelada de limón",
+      "nombre": "Mermelada de limón",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        1910,
+        2865,
+        3820,
+        7640,
+        15280
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "limon",
+          "nombre": "Limón",
+          "cantidad": 4
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 160 · Experto: 480 · Maestro: 960 veces",
+      "imagen": "cocina/images/mermelada de limón.webp"
+    },
+    {
+      "id": "macarrón de limón",
+      "nombre": "Macarrón de limón",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        1100,
+        1650,
+        2200,
+        4400,
+        8800
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "idSiembra": "limon",
+          "nombre": "Limón",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/macarrón de limón.webp"
+    },
+    {
+      "id": "torre de macarrón de limón",
+      "nombre": "Torre de macarrón de limón",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        3560,
+        5340,
+        7120,
+        14240,
+        28480
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Macarrón de limón",
+          "cantidad": 3
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/torre de macarrón de limón.webp"
+    },
+    {
+      "id": "macarrón de mandarina",
+      "nombre": "Macarrón de mandarina",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        65,
+        78,
+        91,
+        104,
+        130
+      ],
+      "precioVentaEstrellas": [
+        700,
+        1050,
+        1400,
+        2800,
+        5600
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mandarina",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/macarrón de mandarina.webp"
+    },
+    {
+      "id": "torre de macarrón de mandarina",
+      "nombre": "Torre de macarrón de mandarina",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        70,
+        84,
+        98,
+        112,
+        140
+      ],
+      "precioVentaEstrellas": [
+        2360,
+        3540,
+        4720,
+        9440,
+        18880
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Macarrón de mandarina",
+          "cantidad": 3
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/torre de macarrón de mandarina.webp"
+    },
+    {
+      "id": "macarrón de matcha",
+      "nombre": "Macarrón de matcha",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        85,
+        102,
+        119,
+        136,
+        170
+      ],
+      "precioVentaEstrellas": [
+        890,
+        1335,
+        1780,
+        3560,
+        7120
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Polvo de matcha",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/macarrón de matcha.webp"
+    },
+    {
+      "id": "torre de macarrón de matcha",
+      "nombre": "Torre de macarrón de matcha",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        90,
+        108,
+        126,
+        144,
+        180
+      ],
+      "precioVentaEstrellas": [
+        2930,
+        4395,
+        5860,
+        11720,
+        23440
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Macarrón de matcha",
+          "cantidad": 3
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/torre de macarrón de matcha.webp"
+    },
+    {
+      "id": "tostada con leche cremosa",
+      "nombre": "Tostada con leche cremosa",
+      "nivelCocina": 4,
+      "energiaEstrellas": [
+        90,
+        108,
+        126,
+        144,
+        180
+      ],
+      "precioVentaEstrellas": [
+        930,
+        1395,
+        1860,
+        3720,
+        7440
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 2
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 120 · Experto: 360 · Maestro: 720 veces",
+      "imagen": "cocina/images/tostada con leche cremosa.webp"
+    },
+    {
+      "id": "pastel conmemorativo de mercado de ensamblaje",
+      "nombre": "Pastel conmemorativo de Mercado de ensamblaje",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        60,
+        72,
+        84,
+        96,
+        120
+      ],
+      "precioVentaEstrellas": [
+        690,
+        1035,
+        1380,
+        2760,
+        5520
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Álbum de Recuerdos del Pueblo",
+      "certificable": false,
+      "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/pastel conmemorativo de mercado de ensamblaje.webp"
+    },
+    {
+      "id": "pastel conmemorativo de encuentros misteriosos",
+      "nombre": "Pastel conmemorativo de Encuentros misteriosos",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        60,
+        72,
+        84,
+        96,
+        120
+      ],
+      "precioVentaEstrellas": [
+        690,
+        1035,
+        1380,
+        2760,
+        5520
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Álbum de Recuerdos del Pueblo",
+      "certificable": false,
+      "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/pastel conmemorativo de encuentros misteriosos.webp"
+    },
+    {
+      "id": "tostada natural",
+      "nombre": "Tostada natural",
+      "nivelCocina": 4,
+      "energiaEstrellas": [
+        80,
+        96,
+        112,
+        128,
+        160
+      ],
+      "precioVentaEstrellas": [
+        850,
+        1275,
+        1700,
+        3400,
+        6800
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 2
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "elegir": 5,
+          "opciones": [
+            {
+              "nombre": "Arándanos"
+            },
+            {
+              "nombre": "Frambuesa"
+            },
+            {
+              "nombre": "Grano de café"
+            },
+            {
+              "nombre": "Leche"
+            },
+            {
+              "idSiembra": "trigo",
+              "nombre": "Trigo"
+            }
+          ]
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 160 · Experto: 480 · Maestro: 960 veces",
+      "imagen": "cocina/images/tostada natural.webp"
+    },
+    {
+      "id": "pastel conmemorativo de festival de fiestas",
+      "nombre": "Pastel conmemorativo de Festival de fiestas",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        60,
+        72,
+        84,
+        96,
+        120
+      ],
+      "precioVentaEstrellas": [
+        690,
+        1035,
+        1380,
+        2760,
+        5520
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Álbum de Recuerdos del Pueblo",
+      "certificable": false,
+      "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/pastel conmemorativo de festival de fiestas.webp"
+    },
+    {
+      "id": "macarons arcoíris",
+      "nombre": "Macarons arcoíris",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        60,
+        72,
+        84,
+        96,
+        120
+      ],
+      "precioVentaEstrellas": [
+        680,
+        1020,
+        1360,
+        2720,
+        5440
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "elegir": 7,
+          "opciones": [
+            {
+              "nombre": "Arándanos"
+            },
+            {
+              "idSiembra": "cereza",
+              "nombre": "Cereza"
+            },
+            {
+              "nombre": "Huevo pasteurizado"
+            },
+            {
+              "idSiembra": "limon",
+              "nombre": "Limón"
+            },
+            {
+              "nombre": "Mandarina"
+            },
+            {
+              "nombre": "Polvo de matcha"
+            },
+            {
+              "idSiembra": "uva",
+              "nombre": "Uva"
+            }
+          ]
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/macarons arcoíris.webp"
+    },
+    {
+      "id": "torre de macarons arcoíris",
+      "nombre": "Torre de macarons arcoíris",
+      "nivelCocina": 15,
+      "energiaEstrellas": [
+        70,
+        84,
+        98,
+        112,
+        140
+      ],
+      "precioVentaEstrellas": [
+        2300,
+        3450,
+        4600,
+        9200,
+        18400
+      ],
+      "ingredientes": [
+        {
+          "elegir": 7,
+          "opciones": [
+            {
+              "nombre": "Macarons arcoíris"
+            },
+            {
+              "nombre": "Macarrón de arándanos"
+            },
+            {
+              "nombre": "Macarrón de cereza"
+            },
+            {
+              "nombre": "Macarrón de limón"
+            },
+            {
+              "nombre": "Macarrón de mandarina"
+            },
+            {
+              "nombre": "Macarrón de matcha"
+            },
+            {
+              "nombre": "Macarrón de uva"
+            }
+          ]
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/torre de macarons arcoíris.webp"
+    },
+    {
+      "id": "tostada de frambuesa",
+      "nombre": "Tostada de frambuesa",
+      "nivelCocina": 4,
+      "energiaEstrellas": [
+        90,
+        108,
+        126,
+        144,
+        180
+      ],
+      "precioVentaEstrellas": [
+        930,
+        1395,
+        1860,
+        3720,
+        7440
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 2
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Frambuesa",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 120 · Experto: 360 · Maestro: 720 veces",
+      "imagen": "cocina/images/tostada de frambuesa.webp"
+    },
+    {
+      "id": "pollo asado",
+      "nombre": "Pollo asado",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        1310,
+        1965,
+        2620,
+        5240,
+        10480
+      ],
+      "ingredientes": [
+        {
+          "nombre": "Pollo selecto",
+          "cantidad": 1
+        },
+        {
+          "idSiembra": "lechuga",
+          "nombre": "Lechuga",
+          "cantidad": 1
+        },
+        {
+          "idSiembra": "maiz",
+          "nombre": "Maíz",
+          "cantidad": 1
+        },
+        {
+          "idSiembra": "zanahoria",
+          "nombre": "Zanahoria",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Periodo de la Tienda de canje de Navidad",
+      "certificable": false,
+      "origen": "Periodo de la Tienda de canje de Navidad (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/pollo asado.webp"
+    },
+    {
+      "id": "tabla de sashimi de mariscos",
+      "nombre": "Tabla de sashimi de mariscos",
+      "nivelCocina": 14,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        1040,
+        1560,
+        2080,
+        4160,
+        8320
+      ],
+      "ingredientes": [
+        {
+          "elegir": 42,
+          "opciones": [
+            {
+              "nombre": "Almeja de perla gigante"
+            },
+            {
+              "nombre": "Anguila europea"
+            },
+            {
+              "nombre": "Atún aleta azul"
+            },
+            {
+              "nombre": "Besugo negro"
+            },
+            {
+              "nombre": "Caballa"
+            },
+            {
+              "nombre": "Calamar del Pacífico"
+            },
+            {
+              "nombre": "Calamar volador europeo"
+            },
+            {
+              "nombre": "Camarón marino"
+            },
+            {
+              "nombre": "Cangrejo real"
+            },
+            {
+              "nombre": "Cangrejo rey de cristal nevado"
+            },
+            {
+              "nombre": "Cirujano aleta amarilla"
+            },
+            {
+              "nombre": "Dorado"
+            },
+            {
+              "nombre": "Eglefino"
+            },
+            {
+              "nombre": "Espinoso de mar"
+            },
+            {
+              "nombre": "Espárrago de mar"
+            },
+            {
+              "nombre": "Jurel japonés"
+            },
+            {
+              "nombre": "Jurel real"
+            },
+            {
+              "nombre": "Langosta europea"
+            },
+            {
+              "nombre": "Listado"
+            },
+            {
+              "nombre": "Lubina marina"
+            },
+            {
+              "nombre": "Mejillón"
+            },
+            {
+              "nombre": "Opah"
+            },
+            {
+              "nombre": "Pez damisela"
+            },
+            {
+              "nombre": "Pez espada"
+            },
+            {
+              "nombre": "Pez globo de cristal nevado"
+            },
+            {
+              "nombre": "Pez león"
+            },
+            {
+              "nombre": "Pez luna"
+            },
+            {
+              "nombre": "Pez rape"
+            },
+            {
+              "nombre": "Pez remo gigante"
+            },
+            {
+              "nombre": "Pez rubio"
+            },
+            {
+              "nombre": "Pez sable"
+            },
+            {
+              "nombre": "Platija europea"
+            },
+            {
+              "nombre": "Pulpo común"
+            },
+            {
+              "nombre": "Pulpo pigmeo del Atlántico"
+            },
+            {
+              "nombre": "Quimera del Atlántico"
+            },
+            {
+              "nombre": "Rodaballo"
+            },
+            {
+              "nombre": "Salmonete listado"
+            },
+            {
+              "nombre": "Salmón del Atlántico"
+            },
+            {
+              "nombre": "Sardina"
+            },
+            {
+              "nombre": "Uva de mar"
+            },
+            {
+              "nombre": "Vieira"
+            },
+            {
+              "nombre": "Wakame"
+            }
+          ]
+        },
+        {
+          "idSiembra": "pepino",
+          "nombre": "Pepino",
+          "cantidad": 1
+        },
+        {
+          "idSiembra": "limon",
+          "nombre": "Limón",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
+      "imagen": "cocina/images/tabla de sashimi de mariscos.webp"
+    },
+    {
+      "id": "papá noel de fresa",
+      "nombre": "Papá Noel de fresa",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        1050,
+        1575,
+        2100,
+        4200,
+        8400
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "fresa",
+          "nombre": "Fresa",
+          "cantidad": 2
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Periodo de la Tienda de canje de Navidad",
+      "certificable": false,
+      "origen": "Periodo de la Tienda de canje de Navidad (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/papá noel de fresa.webp"
+    },
+    {
+      "id": "tostada integral",
+      "nombre": "Tostada integral",
+      "nivelCocina": 4,
+      "energiaEstrellas": [
+        100,
+        120,
+        140,
+        160,
+        200
+      ],
+      "precioVentaEstrellas": [
+        1170,
+        1755,
+        2340,
+        4680,
+        9360
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 2
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Común",
+      "maestria": "Novato: 120 · Experto: 360 · Maestro: 720 veces",
+      "imagen": "cocina/images/tostada integral.webp"
+    },
+    {
+      "id": "pastel conmemorativo de temporada de hielo y nieve",
+      "nombre": "Pastel conmemorativo de Temporada de Hielo y Nieve",
+      "nivelCocina": 1,
+      "energiaEstrellas": [
+        60,
+        72,
+        84,
+        96,
+        120
+      ],
+      "precioVentaEstrellas": [
+        690,
+        1035,
+        1380,
+        2760,
+        5520
+      ],
+      "ingredientes": [
+        {
+          "idSiembra": "trigo",
+          "nombre": "Trigo",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Mantequilla",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Leche",
+          "cantidad": 1
+        },
+        {
+          "nombre": "Huevo pasteurizado",
+          "cantidad": 1
+        }
+      ],
+      "categoria": "Evento",
+      "evento": "Álbum de Recuerdos del Pueblo",
+      "certificable": false,
+      "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
+      "imagen": "cocina/images/pastel conmemorativo de temporada de hielo y nieve.webp"
     }
   ]
 }

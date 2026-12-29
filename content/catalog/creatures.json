@@ -8300,7 +8300,7 @@
       "source": "",
       "sourceUrl": "",
       "extractedOn": "",
-      "level": 14,
+      "level": 15,
       "imageUrl": "asset:catalog/images/insect-green-snail.webp"
     },
     {
@@ -9578,6 +9578,379 @@
       "extractedOn": "",
       "level": 1,
       "imageUrl": "asset:catalog/images/bird-apple-green-opaline-lovebird.webp"
+    },
+    {
+      "id": "fish-arapaima",
+      "category": "Peces",
+      "name": "Arapaima",
+      "nameEn": "Arapaima",
+      "location": [
+        "Lago suburbano"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 15,
+      "shadow": "Grande",
+      "imageUrl": "asset:catalog/images/fish-arapaima.webp"
+    },
+    {
+      "id": "fish-sea-urchin",
+      "category": "Peces",
+      "name": "Erizo de mar",
+      "nameEn": "Sea Urchin",
+      "location": [
+        "Mar antiguo"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Rainy"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 5,
+      "shadow": "Pequeño",
+      "imageUrl": "asset:catalog/images/fish-sea-urchin.webp"
+    },
+    {
+      "id": "fish-sea-star",
+      "category": "Peces",
+      "name": "Estrella de mar",
+      "nameEn": "Sea Star",
+      "location": [
+        "Mar susurrante"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Rainy"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 6,
+      "shadow": "Pequeño",
+      "imageUrl": "asset:catalog/images/fish-sea-star.webp"
+    },
+    {
+      "id": "fish-marsh-crab",
+      "category": "Peces",
+      "name": "Cangrejo de marisma",
+      "nameEn": "Marsh Crab",
+      "location": [
+        "Lago suburbano"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 7,
+      "shadow": "Pequeño",
+      "imageUrl": "asset:catalog/images/fish-marsh-crab.webp"
+    },
+    {
+      "id": "fish-manta-ray",
+      "category": "Peces",
+      "name": "Mantarraya",
+      "nameEn": "Manta Ray",
+      "location": [
+        "Mar susurrante"
+      ],
+      "schedule": [
+        "Day",
+        "Dusk"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 15,
+      "shadow": "Grande",
+      "imageUrl": "asset:catalog/images/fish-manta-ray.webp"
+    },
+    {
+      "id": "bird-victoria-crowned-pigeon",
+      "category": "Pájaros",
+      "name": "Gura de Victoria",
+      "nameEn": "Victoria Crowned Pigeon",
+      "location": [
+        "Torre de cervatillo"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 5,
+      "imageUrl": "asset:catalog/images/bird-victoria-crowned-pigeon.webp"
+    },
+    {
+      "id": "bird-toco-toucan",
+      "category": "Pájaros",
+      "name": "Tucán toco",
+      "nameEn": "Toco Toucan",
+      "location": [
+        "Costa púrpura"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 6,
+      "imageUrl": "asset:catalog/images/bird-toco-toucan.webp"
+    },
+    {
+      "id": "bird-black-crested-titmouse",
+      "category": "Pájaros",
+      "name": "Carbonero crestinegro",
+      "nameEn": "Black-crested Titmouse",
+      "location": [
+        "Lago volcánico"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 7,
+      "imageUrl": "asset:catalog/images/bird-black-crested-titmouse.webp"
+    },
+    {
+      "id": "bird-fairy-pitta",
+      "category": "Pájaros",
+      "name": "Pita ninfa",
+      "nameEn": "Fairy Pitta",
+      "location": [
+        "Torre de cervatillo"
+      ],
+      "schedule": [
+        "Day",
+        "Dusk"
+      ],
+      "weather": [
+        "Rainbow",
+        "Rainy"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 15,
+      "imageUrl": "asset:catalog/images/bird-fairy-pitta.webp"
+    },
+    {
+      "id": "bird-keel-billed-toucan",
+      "category": "Pájaros",
+      "name": "Tucán pico iris",
+      "nameEn": "Keel-billed Toucan",
+      "location": [
+        "Ruinas"
+      ],
+      "schedule": [
+        "Day",
+        "Dusk"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 15,
+      "imageUrl": "asset:catalog/images/bird-keel-billed-toucan.webp"
+    },
+    {
+      "id": "insect-snail",
+      "category": "Insectos",
+      "name": "Caracol",
+      "nameEn": "Snail",
+      "location": [
+        "Costa púrpura"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Rainy"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 4,
+      "imageUrl": "asset:catalog/images/insect-snail.webp"
+    },
+    {
+      "id": "insect-stick-insect",
+      "category": "Insectos",
+      "name": "Insecto palo",
+      "nameEn": "Stick Insect",
+      "location": [
+        "Muelle"
+      ],
+      "schedule": [
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 6,
+      "imageUrl": "asset:catalog/images/insect-stick-insect.webp"
+    },
+    {
+      "id": "insect-leafcutter-ant",
+      "category": "Insectos",
+      "name": "Hormiga cortadora de hojas",
+      "nameEn": "Leafcutter Ant",
+      "location": [
+        "Aguas termales"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn",
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny",
+        "Rainy"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 7,
+      "imageUrl": "asset:catalog/images/insect-leafcutter-ant.webp"
+    },
+    {
+      "id": "insect-thin-winged-cicada",
+      "category": "Insectos",
+      "name": "Cigarra de alas finas",
+      "nameEn": "Thin-winged Cicada",
+      "location": [
+        "Plataformas"
+      ],
+      "schedule": [
+        "Day",
+        "Dawn"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 15,
+      "imageUrl": "asset:catalog/images/insect-thin-winged-cicada.webp"
+    },
+    {
+      "id": "insect-red-rose-stick-insect",
+      "category": "Insectos",
+      "name": "Insecto palo rosa roja",
+      "nameEn": "Red Rose Stick Insect",
+      "location": [
+        "Muelle este de pueblo pesquero"
+      ],
+      "schedule": [
+        "Dusk",
+        "Night"
+      ],
+      "weather": [
+        "Rainbow",
+        "Sunny"
+      ],
+      "event": null,
+      "source": "",
+      "sourceUrl": "",
+      "extractedOn": "",
+      "level": 15,
+      "imageUrl": "asset:catalog/images/insect-red-rose-stick-insect.webp"
     }
   ]
 }

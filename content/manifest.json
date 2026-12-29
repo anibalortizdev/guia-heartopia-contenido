@@ -1,7 +1,7 @@
 {
   "contentVersion": 42,
-  "minAppVersionCode": 36,
   "publishedOn": "2026-12-22",
+  "minAppVersionCode": 36,
   "files": [
     {
       "path": "calendar/clima.json",
@@ -26,8 +26,8 @@
     },
     {
       "path": "catalog/creatures.json",
-      "size": 211108,
-      "sha256": "2c3d7390a499de91c5f99e2131fdb6c6810a532925cfccba28bf921d883b1483"
+      "size": 219028,
+      "sha256": "8d17f48d651568a15abde4466dd83c65885af6170738bfd86263427618bb5741"
     },
     {
       "path": "catalog/images/bird-african-olive-pigeon.webp",
@@ -4242,15 +4242,9 @@
       "minAppVersionCode": 37
     },
     {
-      "path": "comunidad/header_comunidad.jpg",
-      "size": 65906,
-      "sha256": "125470b0c7e2e359293a7cb93770d44b0cf60773527ba2552f0e67b8121541c6",
-      "minAppVersionCode": 44
-    },
-    {
-      "path": "comunidad/header_comunidad_dark.jpg",
-      "size": 71424,
-      "sha256": "fc014a8073558ee405a29fe3d8af958aa6e8a7b431676dbc9db4ae71e1691ce7",
+      "path": "comunidad/calendario_noche.jpg",
+      "size": 74106,
+      "sha256": "8abf857da5119e56169183da9adc30c5529663fa1553c678252088ca69f39642",
       "minAppVersionCode": 44
     },
     {
@@ -4263,12 +4257,6 @@
       "path": "comunidad/calendario_ventana.jpg",
       "size": 193249,
       "sha256": "b07e995bb3e72fa5dade3051b7a81ab574e853f6ea8359a433256c39351acc4f",
-      "minAppVersionCode": 44
-    },
-    {
-      "path": "comunidad/calendario_noche.jpg",
-      "size": 74106,
-      "sha256": "8abf857da5119e56169183da9adc30c5529663fa1553c678252088ca69f39642",
       "minAppVersionCode": 44
     },
     {
@@ -4288,6 +4276,473 @@
       "size": 246055,
       "sha256": "c077c8be33777b9a54e6a7a8d06017a568a658514837b38d7923834aed3bdc1b",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "comunidad/header_comunidad.jpg",
+      "size": 65906,
+      "sha256": "125470b0c7e2e359293a7cb93770d44b0cf60773527ba2552f0e67b8121541c6",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "comunidad/header_comunidad_dark.jpg",
+      "size": 71424,
+      "sha256": "fc014a8073558ee405a29fe3d8af958aa6e8a7b431676dbc9db4ae71e1691ce7",
+      "minAppVersionCode": 44
+    },
+    {
+      "path": "content/catalog/creatures.json",
+      "size": 228984,
+      "sha256": "a3ed970c521e56f14ee98abdb8255bf1357e97f6bd10900cb15e728a0f28698a"
+    },
+    {
+      "path": "content/catalog/images/bird-black-crested-titmouse.webp",
+      "size": 3536,
+      "sha256": "ea3577e675a0c2c11b08eaa6c2b5f192a482549885a2c2811e033bdf51c2279b"
+    },
+    {
+      "path": "content/catalog/images/bird-fairy-pitta.webp",
+      "size": 28956,
+      "sha256": "24d06fb952b667999a0d277ff2eb9f28fe484c550e9423d4ca99504f27a72a41"
+    },
+    {
+      "path": "content/catalog/images/bird-keel-billed-toucan.webp",
+      "size": 23246,
+      "sha256": "01d1106e9b467f8e784874991718d051817d8d6596b492949645d8b3a3616f13"
+    },
+    {
+      "path": "content/catalog/images/bird-toco-toucan.webp",
+      "size": 22940,
+      "sha256": "4cf8e3d2cb1d9490169ae8409a67c06a124a9471b7f3f2e5c36e86339c9b6544"
+    },
+    {
+      "path": "content/catalog/images/bird-victoria-crowned-pigeon.webp",
+      "size": 25068,
+      "sha256": "872483157e70351ad24ab61be1b833515b4fa002fb5d183c4eb80f08e16e3df0"
+    },
+    {
+      "path": "content/catalog/images/fish-arapaima.webp",
+      "size": 24084,
+      "sha256": "112ee92ea9a70354e734edbe02c104e4b3e2f0da302752840a88ed0fdeb70266"
+    },
+    {
+      "path": "content/catalog/images/fish-manta-ray.webp",
+      "size": 22918,
+      "sha256": "3a037045bdfe937600e7df1afe9b755514ffcf5e755882b5daf55295d34a04b2"
+    },
+    {
+      "path": "content/catalog/images/fish-marsh-crab.webp",
+      "size": 36284,
+      "sha256": "ed5ce9439c7250e97e7c69a0ea66e48e407444ca40dedf1b0f64619c360b5c94"
+    },
+    {
+      "path": "content/catalog/images/fish-sea-star.webp",
+      "size": 21852,
+      "sha256": "9a4415daabfb581b622c79ad86016a39dd317cd0c2232be960532ae316567312"
+    },
+    {
+      "path": "content/catalog/images/fish-sea-urchin.webp",
+      "size": 44634,
+      "sha256": "94ada8ac11efd095a272819f525626096ff0ffa3debfae21cbafdc7a70c28f8e"
+    },
+    {
+      "path": "content/catalog/images/insect-leafcutter-ant.webp",
+      "size": 24064,
+      "sha256": "ce7064bece0bf3681b8ff2927aca531147e7882c7d8d5dae5b133a0d174080cf"
+    },
+    {
+      "path": "content/catalog/images/insect-red-rose-stick-insect.webp",
+      "size": 38948,
+      "sha256": "5595f7baef3365b0b208e78c282bfe050b7b1e9493062252e411bd429453c033"
+    },
+    {
+      "path": "content/catalog/images/insect-snail.webp",
+      "size": 24876,
+      "sha256": "6344737030cb70f5f5364b7cfa3942d8b64ba9dc957d9a27192359e2761c2241"
+    },
+    {
+      "path": "content/catalog/images/insect-stick-insect.webp",
+      "size": 40694,
+      "sha256": "37f02ee2b980632af00a47106da08d706b8e0eb5892dfed031055def63c8b9ea"
+    },
+    {
+      "path": "content/catalog/images/insect-thin-winged-cicada.webp",
+      "size": 22314,
+      "sha256": "ea02bd935f4652f0ae3c7f102279445d1a02ef33349ea44fd061e1050931b932"
+    },
+    {
+      "path": "content/cocina/images/beaver-cup-build-challenge-commemorative-cake.webp",
+      "size": 27160,
+      "sha256": "a728fd8a72983edcacb2c5a5673f4389f2e7bebf88028ef2fa5f902e3fe374a9"
+    },
+    {
+      "path": "content/cocina/images/beef-wellington.webp",
+      "size": 25380,
+      "sha256": "bf625d68c4043ea7e79c821558899cf991b0028689f2c924e1506ad3ff2fd37c"
+    },
+    {
+      "path": "content/cocina/images/blueberry-macaron-tower.webp",
+      "size": 23606,
+      "sha256": "f579bda372d59f374d359038b8c9d24bc4920f75abc1747ef4735c56462f8dde"
+    },
+    {
+      "path": "content/cocina/images/blueberry-macaron.webp",
+      "size": 30736,
+      "sha256": "71e4221eb2695aa723abce576270fee66574573a3917721e8629482a3bba6ed5"
+    },
+    {
+      "path": "content/cocina/images/blueberry-toast.webp",
+      "size": 23080,
+      "sha256": "cffad81586c73fe4b659966e9c0f81b63faa3e6bce4dad5c92aa472fc2b3f493"
+    },
+    {
+      "path": "content/cocina/images/call-of-whales-commemorative-cake.webp",
+      "size": 28590,
+      "sha256": "48349625e190b5c2eba4526c026f2664cc5e3fcb25c43c9e8b00b8ec33633e22"
+    },
+    {
+      "path": "content/cocina/images/cherry-jam.webp",
+      "size": 36424,
+      "sha256": "71ffb9fadda73754f1aa1b6e03a1b95585f2768f051e548087b0409bbfb3474b"
+    },
+    {
+      "path": "content/cocina/images/cherry-macaron-tower.webp",
+      "size": 25802,
+      "sha256": "1070a2e21c06c81b9c7614154c7b811951bd1ebfbe12bd2965ab4fa43dc68057"
+    },
+    {
+      "path": "content/cocina/images/cherry-macaron.webp",
+      "size": 30806,
+      "sha256": "76d892704e56091cbb1dce20d1778c63a20fa1f8ffcadf59ec30834513dd9c18"
+    },
+    {
+      "path": "content/cocina/images/coffee-toast.webp",
+      "size": 18876,
+      "sha256": "5358782c47c65caa668f433ec129017f1452231db40771c3ab25d86b5f2a5f36"
+    },
+    {
+      "path": "content/cocina/images/dreamlight-cinematics-commemorative-cake.webp",
+      "size": 33448,
+      "sha256": "3b14fa8528473fe940dde2a90c3ac377a92cc1f741547d1fc701a0e9bbebb294"
+    },
+    {
+      "path": "content/cocina/images/echo-of-ancients-commemorative-cake.webp",
+      "size": 24940,
+      "sha256": "c9cda8eb5d43ea2652399a8032148d4b11b94a6a77ed246f3da16aec80ce47c6"
+    },
+    {
+      "path": "content/cocina/images/grape-macaron-tower.webp",
+      "size": 24930,
+      "sha256": "2051a07435ec2f0855478729041e6f3009e017c85bb9873681e4405b4aa115c5"
+    },
+    {
+      "path": "content/cocina/images/grape-macaron.webp",
+      "size": 30162,
+      "sha256": "d50b0b778918f79f7b41cdc1fb3dfb7500ed5b8fbf05cb0b9b162606e29b9b2b"
+    },
+    {
+      "path": "content/cocina/images/ingredientes/pollo-selecto.webp",
+      "size": 24002,
+      "sha256": "a2124e9e91fecd04324c358c2673138dd4f42bc642922f32d3dd87a9ed534f42"
+    },
+    {
+      "path": "content/cocina/images/lemon-jam.webp",
+      "size": 31118,
+      "sha256": "97aa7ab3bb19e45547b5b5a3556eaa7fb65ed3a6e74755f776ef456270303cda"
+    },
+    {
+      "path": "content/cocina/images/lemon-macaron-tower.webp",
+      "size": 25270,
+      "sha256": "5d3f08a6b95bc27d5c83d4855a8fb16bf9a8765d2d11109fbc59b4b7530ddb68"
+    },
+    {
+      "path": "content/cocina/images/lemon-macaron.webp",
+      "size": 28996,
+      "sha256": "50bd43daa12689f41e6d83566951c01f12bd7c82d7ac545e8c2fa4c2abbd12dc"
+    },
+    {
+      "path": "content/cocina/images/mandarin-macaron-tower.webp",
+      "size": 24352,
+      "sha256": "6529a9d208c46cb3665a5a01fc1265743b4bfce0a520fbb545cf17413d5db731"
+    },
+    {
+      "path": "content/cocina/images/mandarin-macaron.webp",
+      "size": 30498,
+      "sha256": "5904d00a12e4cafe1b17aa629d18d080ada79ef746b95fef11c31c8200933d4b"
+    },
+    {
+      "path": "content/cocina/images/matcha-macaron-tower.webp",
+      "size": 24240,
+      "sha256": "f6eeb723a101e071b151d0e21d555fba422a54d33a1361d2d7a428986a68b556"
+    },
+    {
+      "path": "content/cocina/images/matcha-macaron.webp",
+      "size": 24922,
+      "sha256": "827eff316e7dc24f571644eda3445bb78f7d1cc9de66e5b71fbd642150dfda6d"
+    },
+    {
+      "path": "content/cocina/images/milk-toast.webp",
+      "size": 23302,
+      "sha256": "9ece0e1564b071b5707ecffd75698b6daec9dbd5fb378d5b7fc53305a99b1180"
+    },
+    {
+      "path": "content/cocina/images/modular-streets-commemorative-cake.webp",
+      "size": 21006,
+      "sha256": "b115fd9176f29d9b7967147595f846333a6f6ab9c9039612d8732e7b3b746b71"
+    },
+    {
+      "path": "content/cocina/images/night-of-divination-commemorative-cake.webp",
+      "size": 32224,
+      "sha256": "00ce1449dc28a9fc6b4d57098172b5f9833b258ed41ad88a4ea376672dc958ec"
+    },
+    {
+      "path": "content/cocina/images/original-toast.webp",
+      "size": 22464,
+      "sha256": "c630f69ce16f54e593bd297fd2d3aca0b7db62dd9fe11c7061f2019e1fab3f06"
+    },
+    {
+      "path": "content/cocina/images/party-festival-commemorative-cake.webp",
+      "size": 42936,
+      "sha256": "6d59f08333132722dfd5ace6ec45904b93a79eba055c98151f5d73aa1f64f311"
+    },
+    {
+      "path": "content/cocina/images/rainbow-macaron-tower.webp",
+      "size": 26554,
+      "sha256": "743486bf3fa565141e7022b1fa45f5bf6846c82cbb4c46b447811a7fb1915cd2"
+    },
+    {
+      "path": "content/cocina/images/rainbow-macaron.webp",
+      "size": 26558,
+      "sha256": "89c3515f2df0bc12c358492fa494b4d8439999beec203fc5e99cf4f75fb31baa"
+    },
+    {
+      "path": "content/cocina/images/raspberry-toast.webp",
+      "size": 22436,
+      "sha256": "38fa8da9d4d469af0ecfa82bc8e9fdf3fd56f6ddfdca99e254d07ed7d9e434b9"
+    },
+    {
+      "path": "content/cocina/images/roast-chicken.webp",
+      "size": 25938,
+      "sha256": "703e958c370cd88fcc4f1153dc8b55e845c4f3ea1af5a614b815fe22f64cde50"
+    },
+    {
+      "path": "content/cocina/images/seafood-sashimi-platter.webp",
+      "size": 36746,
+      "sha256": "aa6ff3aa48b1d5cd7ed12e1d97bc299c3a6bd3487932f496bd3e52f699ba49ed"
+    },
+    {
+      "path": "content/cocina/images/strawberry-santa-claus.webp",
+      "size": 30964,
+      "sha256": "9c9ed09e3ae7e8d927c8f7fe0aad1551f2638b5edd1a19ff4a65be9d04dd54a3"
+    },
+    {
+      "path": "content/cocina/images/whole-wheat-toast.webp",
+      "size": 20130,
+      "sha256": "4c9192776fe2d58a8fb690c37f9d625ed1a0beb1c46c2d86db27c6e9ffaeb43c"
+    },
+    {
+      "path": "content/cocina/images/winter-frost-season-commemorative-cake.webp",
+      "size": 23154,
+      "sha256": "19f661f03f6d5af3e77825809fa35eefeb91bfa866d8084cec2643be93f117b0"
+    },
+    {
+      "path": "content/cocina/recetas.json",
+      "size": 254462,
+      "sha256": "7507a24c1078bc3e84919e1b594e1c812cb18a03b507483e5ad5d34e13602c36"
+    },
+    {
+      "path": "content/huerto/flores.json",
+      "size": 57192,
+      "sha256": "e34b8e1b821eb3f405ab2a8db7f7159f7e31f0b24c592a94f1309409aac7979a"
+    },
+    {
+      "path": "content/huerto/images/flores/aciano-amarillo.webp",
+      "size": 39982,
+      "sha256": "97042d8d8af9231c5b9b35c1712a95d1ad913853b792f54fe50c0d001e4b9dfc"
+    },
+    {
+      "path": "content/huerto/images/flores/aciano-azul.webp",
+      "size": 43312,
+      "sha256": "f47630905f200d0729ad274a2bac40e80cbd6d1a7714a40005173525365f766a"
+    },
+    {
+      "path": "content/huerto/images/flores/aciano-blanco.webp",
+      "size": 38324,
+      "sha256": "b157a9761b55de2bb9bf8101d7bbbfcc9e909bae926978c7037cf472de861783"
+    },
+    {
+      "path": "content/huerto/images/flores/aciano-crepusculo.webp",
+      "size": 36674,
+      "sha256": "f2f1b140389e2f176cf38e5456a4bdb01b8feb5f828bffeba79c858dcea7e689"
+    },
+    {
+      "path": "content/huerto/images/flores/aciano-durazno.webp",
+      "size": 41808,
+      "sha256": "4e8d565f06abd37f9ff8ef103ca4740b8a864b60267457d7360becd25f261c2c"
+    },
+    {
+      "path": "content/huerto/images/flores/aciano-luminiscente.webp",
+      "size": 38196,
+      "sha256": "68c5733f8f970d1035417cfb7a4dbd057980d96ee211f46a5ff8e9aab6c65f04"
+    },
+    {
+      "path": "content/huerto/images/flores/aciano-morado.webp",
+      "size": 43610,
+      "sha256": "0caeb1e58f24d316c78a143d61c7cbf1b7a9d6e7cc137e7b2d4e67ebee539f80"
+    },
+    {
+      "path": "content/huerto/images/flores/aciano-naranja.webp",
+      "size": 41316,
+      "sha256": "de785cbad7c620c8f4fc44f87487f35cb10aa175369c61779a60406276daa803"
+    },
+    {
+      "path": "content/huerto/images/flores/aciano-negro.webp",
+      "size": 35018,
+      "sha256": "d9f2056f97529d71df95f9dcbc4641af1ec5f4504df3b2f9bf374a32d6a919c9"
+    },
+    {
+      "path": "content/huerto/images/flores/aciano-rojo.webp",
+      "size": 40294,
+      "sha256": "f2dd12d7a6871e761eb7443ccd088f704e8a7c6e4d2fad624a975dcc012c7bfc"
+    },
+    {
+      "path": "content/huerto/images/flores/aciano-rosado.webp",
+      "size": 41274,
+      "sha256": "597d0eebadaa76bcd0663cc12ab6b8b54d82f9684191bdd86e1615dac280dd33"
+    },
+    {
+      "path": "content/huerto/images/flores/canna-amarillo.webp",
+      "size": 33620,
+      "sha256": "2cdcb5d37f4bae24fca1263d0635443980d798d1af1d3ec9675c12e3f602c514"
+    },
+    {
+      "path": "content/huerto/images/flores/canna-blanco.webp",
+      "size": 33036,
+      "sha256": "fa7b90d8b88cb4487189cc07c12e14b8ebbc29836ad8a3c25f0ecd7852195189"
+    },
+    {
+      "path": "content/huerto/images/flores/canna-crepusculo.webp",
+      "size": 31710,
+      "sha256": "fae874005cc11cd074db89e6698c3f00d1dfe1e6a0d5fc82098994c50f74c0b7"
+    },
+    {
+      "path": "content/huerto/images/flores/canna-durazno.webp",
+      "size": 35056,
+      "sha256": "26d714f5a9417efbafd535097779ec784a7e3cd5150c378cb3830a50a737e2ae"
+    },
+    {
+      "path": "content/huerto/images/flores/canna-luminiscente.webp",
+      "size": 29978,
+      "sha256": "10a3560de3b3aefd484ebcea38300a9406c78aac6d557c7751d3eb2a1ff0c770"
+    },
+    {
+      "path": "content/huerto/images/flores/canna-morado.webp",
+      "size": 35584,
+      "sha256": "71aa83887f07ecd966ed06dba7403fd1345e303f63c10aac0d2d6159eaee9d79"
+    },
+    {
+      "path": "content/huerto/images/flores/canna-naranja.webp",
+      "size": 34566,
+      "sha256": "760b9f6d917e7e8a6ef1eaa0e051b8f8fcc193913ed84e55fb09db629f52b44c"
+    },
+    {
+      "path": "content/huerto/images/flores/canna-negro.webp",
+      "size": 32980,
+      "sha256": "323263a6ef0167ff709677c85f6194992dc1ce243227cd1d84a3977587ca5ca3"
+    },
+    {
+      "path": "content/huerto/images/flores/canna-rojo.webp",
+      "size": 35012,
+      "sha256": "51464b704f25c7563688b4c79ed733b2f8079b031c6d817c49fdbaf01221371b"
+    },
+    {
+      "path": "content/huerto/images/flores/canna-rosado.webp",
+      "size": 33626,
+      "sha256": "2017751a19d8adeb8a7aeac3c8c747dd155db4d6fb5fe13c7f64b3a7909b19c1"
+    },
+    {
+      "path": "content/huerto/images/flores/canna-verde.webp",
+      "size": 33474,
+      "sha256": "7cac259154ae4b1777a6d4f76f82244ce234382dc322ac06eedac48b989bf6d8"
+    },
+    {
+      "path": "content/huerto/images/flores/iris-amarillo.webp",
+      "size": 34736,
+      "sha256": "c221a07aeb990c5a6ab5569aca2cd5c09a02b8f4c4b0b000e442442d347e0db6"
+    },
+    {
+      "path": "content/huerto/images/flores/iris-azul.webp",
+      "size": 34762,
+      "sha256": "8e6e0401db0916b168b3c325ff4f32a9bc4c5b60d4a77ae4eed7aa28fc4d9673"
+    },
+    {
+      "path": "content/huerto/images/flores/iris-blanco.webp",
+      "size": 33502,
+      "sha256": "1f1d8f5610db7f4736fe918d2a15693eeaf3939ef1cc2918f2d44714af836a20"
+    },
+    {
+      "path": "content/huerto/images/flores/iris-durazno.webp",
+      "size": 36194,
+      "sha256": "d29ccaf9131ccc3e1bb60f06481e05c0a2236dabf461e9947770b6eb2334bacd"
+    },
+    {
+      "path": "content/huerto/images/flores/iris-luminiscente.webp",
+      "size": 34752,
+      "sha256": "f51b5ea1cce7a59af6f768fac3ae9cb0abbc4c9a7d65f61ba5cf1ac54a591664"
+    },
+    {
+      "path": "content/huerto/images/flores/iris-morado.webp",
+      "size": 35460,
+      "sha256": "76ac005eef466463b0536f8d397478ea69402fd49792821836c398f46ee07715"
+    },
+    {
+      "path": "content/huerto/images/flores/iris-naranja.webp",
+      "size": 35390,
+      "sha256": "48c73d7c2b0fd8a5316d7b328af7c911d34810f4a37a2c032bfaa62642c639eb"
+    },
+    {
+      "path": "content/huerto/images/flores/iris-negro.webp",
+      "size": 33780,
+      "sha256": "b32728a7afc49bcbf4269ec7b7074b844900499f8c585c864aa96cd3d86a571e"
+    },
+    {
+      "path": "content/huerto/images/flores/iris-rojo.webp",
+      "size": 34892,
+      "sha256": "58f64e8ca96e0471990064f778def31becc0a7d089fbde10b7d44848a8f686b7"
+    },
+    {
+      "path": "content/huerto/images/flores/iris-rosado.webp",
+      "size": 34248,
+      "sha256": "51b9b7f9ac1d87b601903f181dbc9234765abb8c3c3843676da9e4816f027fdc"
+    },
+    {
+      "path": "content/huerto/images/siembras/cebolla.webp",
+      "size": 26686,
+      "sha256": "0620418e5d34260ad4276a94a3c1554623d6f43a3b943ee5bf1299e210fc8dd7"
+    },
+    {
+      "path": "content/huerto/images/siembras/cereza.webp",
+      "size": 22052,
+      "sha256": "1e01f5731472ac90ee623a409a6606423dbeff5b96b0c84576398f33ff0dbb72"
+    },
+    {
+      "path": "content/huerto/images/siembras/limon.webp",
+      "size": 11886,
+      "sha256": "a744d4129eac44ba1cb4be3698df9495ff3501a0ccb026f5d10facad041e8fe0"
+    },
+    {
+      "path": "content/huerto/images/siembras/pepino.webp",
+      "size": 12132,
+      "sha256": "35bea640a37e496b82a5c79a3b9868990db8bd2d563b821d948ab5286695826f"
+    },
+    {
+      "path": "content/huerto/siembras.json",
+      "size": 10805,
+      "sha256": "07dc3751f51781f8c2228d35de585bb11edc36476a9c9628bb3eb924aba6b096"
+    },
+    {
+      "path": "content/manifest.json",
+      "size": 195356,
+      "sha256": "2213b98460f376043993efa62eb1f4be18effbc01dd1209a59f05807478f38c5"
     },
     {
       "path": "huerto/flores.json",

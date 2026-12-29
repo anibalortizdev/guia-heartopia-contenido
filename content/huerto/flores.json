@@ -1306,6 +1306,646 @@
         }
       ],
       "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia. Imagen genérica para las 10 variantes de color."
+    },
+    {
+      "id": "iris-rojo",
+      "nombre": "Iris rojo",
+      "nivelSiembra": 7,
+      "tiempoCrecimientoMinutos": 1800,
+      "precioSemilla": 120,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/iris-rojo.webp",
+      "variantes": [
+        {
+          "id": "iris-rojo",
+          "nombre": "Iris Rojo",
+          "color": "rojo",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 360,
+          "imagen": "huerto/images/flores/iris-rojo.webp"
+        }
+      ]
+    },
+    {
+      "id": "iris-amarillo",
+      "nombre": "Iris amarillo",
+      "nivelSiembra": 7,
+      "tiempoCrecimientoMinutos": 1800,
+      "precioSemilla": 120,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/iris-amarillo.webp",
+      "variantes": [
+        {
+          "id": "iris-amarillo",
+          "nombre": "Iris Amarillo",
+          "color": "amarillo",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 360,
+          "imagen": "huerto/images/flores/iris-amarillo.webp"
+        }
+      ]
+    },
+    {
+      "id": "iris-blanco",
+      "nombre": "Iris blanco",
+      "nivelSiembra": 7,
+      "tiempoCrecimientoMinutos": 1800,
+      "precioSemilla": 120,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/iris-blanco.webp",
+      "variantes": [
+        {
+          "id": "iris-blanco",
+          "nombre": "Iris Blanco",
+          "color": "blanco",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 360,
+          "imagen": "huerto/images/flores/iris-blanco.webp"
+        }
+      ]
+    },
+    {
+      "id": "iris-naranja",
+      "nombre": "Iris naranja",
+      "nivelSiembra": 7,
+      "tiempoCrecimientoMinutos": 1800,
+      "precioSemilla": 120,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/iris-naranja.webp",
+      "variantes": [
+        {
+          "id": "iris-naranja",
+          "nombre": "Iris Naranja",
+          "color": "naranja",
+          "origen": "cruce",
+          "estrellas": 2,
+          "precioVenta": 540,
+          "imagen": "huerto/images/flores/iris-naranja.webp"
+        }
+      ]
+    },
+    {
+      "id": "iris-rosado",
+      "nombre": "Iris rosado",
+      "nivelSiembra": 7,
+      "tiempoCrecimientoMinutos": 1800,
+      "precioSemilla": 120,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/iris-rosado.webp",
+      "variantes": [
+        {
+          "id": "iris-rosado",
+          "nombre": "Iris Rosado",
+          "color": "rosado",
+          "origen": "cruce",
+          "estrellas": 2,
+          "precioVenta": 540,
+          "imagen": "huerto/images/flores/iris-rosado.webp"
+        }
+      ]
+    },
+    {
+      "id": "iris-negro",
+      "nombre": "Iris negro",
+      "nivelSiembra": 7,
+      "tiempoCrecimientoMinutos": 1800,
+      "precioSemilla": 120,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/iris-negro.webp",
+      "variantes": [
+        {
+          "id": "iris-negro",
+          "nombre": "Iris Negro",
+          "color": "negro",
+          "origen": "cruce",
+          "estrellas": 3,
+          "precioVenta": 720,
+          "imagen": "huerto/images/flores/iris-negro.webp"
+        }
+      ]
+    },
+    {
+      "id": "iris-durazno",
+      "nombre": "Iris durazno",
+      "nivelSiembra": 7,
+      "tiempoCrecimientoMinutos": 1800,
+      "precioSemilla": 120,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/iris-durazno.webp",
+      "variantes": [
+        {
+          "id": "iris-durazno",
+          "nombre": "Iris Durazno",
+          "color": "durazno",
+          "origen": "cruce",
+          "estrellas": 3,
+          "precioVenta": 720,
+          "imagen": "huerto/images/flores/iris-durazno.webp"
+        }
+      ]
+    },
+    {
+      "id": "iris-morado",
+      "nombre": "Iris morado",
+      "nivelSiembra": 7,
+      "tiempoCrecimientoMinutos": 1800,
+      "precioSemilla": 120,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/iris-morado.webp",
+      "variantes": [
+        {
+          "id": "iris-morado",
+          "nombre": "Iris Morado",
+          "color": "morado",
+          "origen": "cruce",
+          "estrellas": 4,
+          "precioVenta": 900,
+          "imagen": "huerto/images/flores/iris-morado.webp"
+        }
+      ]
+    },
+    {
+      "id": "iris-azul",
+      "nombre": "Iris azul",
+      "nivelSiembra": 7,
+      "tiempoCrecimientoMinutos": 1800,
+      "precioSemilla": 120,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/iris-azul.webp",
+      "variantes": [
+        {
+          "id": "iris-azul",
+          "nombre": "Iris Azul",
+          "color": "azul",
+          "origen": "cruce",
+          "estrellas": 5,
+          "precioVenta": 1440,
+          "imagen": "huerto/images/flores/iris-azul.webp"
+        }
+      ]
+    },
+    {
+      "id": "iris-luminiscente",
+      "nombre": "Iris luminiscente",
+      "nivelSiembra": 7,
+      "tiempoCrecimientoMinutos": 1800,
+      "precioSemilla": 120,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/iris-luminiscente.webp",
+      "variantes": [
+        {
+          "id": "iris-luminiscente",
+          "nombre": "Iris Luminiscente",
+          "color": "luminiscente",
+          "origen": "cruce",
+          "estrellas": 5,
+          "precioVenta": 1440,
+          "imagen": "huerto/images/flores/iris-luminiscente.webp"
+        }
+      ]
+    },
+    {
+      "id": "canna-rojo",
+      "nombre": "Caña de indias rojo",
+      "nivelSiembra": 14,
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/canna-rojo.webp",
+      "variantes": [
+        {
+          "id": "canna-rojo",
+          "nombre": "Caña de indias Rojo",
+          "color": "rojo",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 845,
+          "imagen": "huerto/images/flores/canna-rojo.webp"
+        }
+      ]
+    },
+    {
+      "id": "canna-amarillo",
+      "nombre": "Caña de indias amarillo",
+      "nivelSiembra": 14,
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/canna-amarillo.webp",
+      "variantes": [
+        {
+          "id": "canna-amarillo",
+          "nombre": "Caña de indias Amarillo",
+          "color": "amarillo",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 845,
+          "imagen": "huerto/images/flores/canna-amarillo.webp"
+        }
+      ]
+    },
+    {
+      "id": "canna-blanco",
+      "nombre": "Caña de indias blanco",
+      "nivelSiembra": 14,
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/canna-blanco.webp",
+      "variantes": [
+        {
+          "id": "canna-blanco",
+          "nombre": "Caña de indias Blanco",
+          "color": "blanco",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 845,
+          "imagen": "huerto/images/flores/canna-blanco.webp"
+        }
+      ]
+    },
+    {
+      "id": "canna-naranja",
+      "nombre": "Caña de indias naranja",
+      "nivelSiembra": 14,
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/canna-naranja.webp",
+      "variantes": [
+        {
+          "id": "canna-naranja",
+          "nombre": "Caña de indias Naranja",
+          "color": "naranja",
+          "origen": "cruce",
+          "estrellas": 2,
+          "precioVenta": 1270,
+          "imagen": "huerto/images/flores/canna-naranja.webp"
+        }
+      ]
+    },
+    {
+      "id": "canna-rosado",
+      "nombre": "Caña de indias rosado",
+      "nivelSiembra": 14,
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/canna-rosado.webp",
+      "variantes": [
+        {
+          "id": "canna-rosado",
+          "nombre": "Caña de indias Rosado",
+          "color": "rosado",
+          "origen": "cruce",
+          "estrellas": 2,
+          "precioVenta": 1270,
+          "imagen": "huerto/images/flores/canna-rosado.webp"
+        }
+      ]
+    },
+    {
+      "id": "canna-negro",
+      "nombre": "Caña de indias negro",
+      "nivelSiembra": 14,
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/canna-negro.webp",
+      "variantes": [
+        {
+          "id": "canna-negro",
+          "nombre": "Caña de indias Negro",
+          "color": "negro",
+          "origen": "cruce",
+          "estrellas": 3,
+          "precioVenta": 1690,
+          "imagen": "huerto/images/flores/canna-negro.webp"
+        }
+      ]
+    },
+    {
+      "id": "canna-durazno",
+      "nombre": "Caña de indias durazno",
+      "nivelSiembra": 14,
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/canna-durazno.webp",
+      "variantes": [
+        {
+          "id": "canna-durazno",
+          "nombre": "Caña de indias Durazno",
+          "color": "durazno",
+          "origen": "cruce",
+          "estrellas": 3,
+          "precioVenta": 1690,
+          "imagen": "huerto/images/flores/canna-durazno.webp"
+        }
+      ]
+    },
+    {
+      "id": "canna-morado",
+      "nombre": "Caña de indias morado",
+      "nivelSiembra": 14,
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/canna-morado.webp",
+      "variantes": [
+        {
+          "id": "canna-morado",
+          "nombre": "Caña de indias Morado",
+          "color": "morado",
+          "origen": "cruce",
+          "estrellas": 4,
+          "precioVenta": 2115,
+          "imagen": "huerto/images/flores/canna-morado.webp"
+        }
+      ]
+    },
+    {
+      "id": "canna-verde",
+      "nombre": "Caña de indias verde",
+      "nivelSiembra": 14,
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/canna-verde.webp",
+      "variantes": [
+        {
+          "id": "canna-verde",
+          "nombre": "Caña de indias Verde",
+          "color": "verde",
+          "origen": "cruce",
+          "estrellas": 4,
+          "precioVenta": 2115,
+          "imagen": "huerto/images/flores/canna-verde.webp"
+        }
+      ]
+    },
+    {
+      "id": "canna-crepúsculo",
+      "nombre": "Caña de indias crepúsculo",
+      "nivelSiembra": 14,
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/canna-crepúsculo.webp",
+      "variantes": [
+        {
+          "id": "canna-crepúsculo",
+          "nombre": "Caña de indias Crepúsculo",
+          "color": "crepúsculo",
+          "origen": "cruce",
+          "estrellas": 5,
+          "precioVenta": 3380,
+          "imagen": "huerto/images/flores/canna-crepúsculo.webp"
+        }
+      ]
+    },
+    {
+      "id": "canna-luminiscente",
+      "nombre": "Caña de indias luminiscente",
+      "nivelSiembra": 14,
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/canna-luminiscente.webp",
+      "variantes": [
+        {
+          "id": "canna-luminiscente",
+          "nombre": "Caña de indias Luminiscente",
+          "color": "luminiscente",
+          "origen": "cruce",
+          "estrellas": 5,
+          "precioVenta": 3380,
+          "imagen": "huerto/images/flores/canna-luminiscente.webp"
+        }
+      ]
+    },
+    {
+      "id": "aciano-rojo",
+      "nombre": "Aciano rojo",
+      "nivelSiembra": 15,
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/aciano-rojo.webp",
+      "variantes": [
+        {
+          "id": "aciano-rojo",
+          "nombre": "Aciano Rojo",
+          "color": "rojo",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 865,
+          "imagen": "huerto/images/flores/aciano-rojo.webp"
+        }
+      ]
+    },
+    {
+      "id": "aciano-amarillo",
+      "nombre": "Aciano amarillo",
+      "nivelSiembra": 15,
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/aciano-amarillo.webp",
+      "variantes": [
+        {
+          "id": "aciano-amarillo",
+          "nombre": "Aciano Amarillo",
+          "color": "amarillo",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 865,
+          "imagen": "huerto/images/flores/aciano-amarillo.webp"
+        }
+      ]
+    },
+    {
+      "id": "aciano-blanco",
+      "nombre": "Aciano blanco",
+      "nivelSiembra": 15,
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/aciano-blanco.webp",
+      "variantes": [
+        {
+          "id": "aciano-blanco",
+          "nombre": "Aciano Blanco",
+          "color": "blanco",
+          "origen": "tienda",
+          "estrellas": 1,
+          "precioVenta": 865,
+          "imagen": "huerto/images/flores/aciano-blanco.webp"
+        }
+      ]
+    },
+    {
+      "id": "aciano-naranja",
+      "nombre": "Aciano naranja",
+      "nivelSiembra": 15,
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/aciano-naranja.webp",
+      "variantes": [
+        {
+          "id": "aciano-naranja",
+          "nombre": "Aciano Naranja",
+          "color": "naranja",
+          "origen": "cruce",
+          "estrellas": 2,
+          "precioVenta": 1300,
+          "imagen": "huerto/images/flores/aciano-naranja.webp"
+        }
+      ]
+    },
+    {
+      "id": "aciano-rosado",
+      "nombre": "Aciano rosado",
+      "nivelSiembra": 15,
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/aciano-rosado.webp",
+      "variantes": [
+        {
+          "id": "aciano-rosado",
+          "nombre": "Aciano Rosado",
+          "color": "rosado",
+          "origen": "cruce",
+          "estrellas": 2,
+          "precioVenta": 1300,
+          "imagen": "huerto/images/flores/aciano-rosado.webp"
+        }
+      ]
+    },
+    {
+      "id": "aciano-negro",
+      "nombre": "Aciano negro",
+      "nivelSiembra": 15,
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/aciano-negro.webp",
+      "variantes": [
+        {
+          "id": "aciano-negro",
+          "nombre": "Aciano Negro",
+          "color": "negro",
+          "origen": "cruce",
+          "estrellas": 3,
+          "precioVenta": 1730,
+          "imagen": "huerto/images/flores/aciano-negro.webp"
+        }
+      ]
+    },
+    {
+      "id": "aciano-durazno",
+      "nombre": "Aciano durazno",
+      "nivelSiembra": 15,
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/aciano-durazno.webp",
+      "variantes": [
+        {
+          "id": "aciano-durazno",
+          "nombre": "Aciano Durazno",
+          "color": "durazno",
+          "origen": "cruce",
+          "estrellas": 3,
+          "precioVenta": 1730,
+          "imagen": "huerto/images/flores/aciano-durazno.webp"
+        }
+      ]
+    },
+    {
+      "id": "aciano-morado",
+      "nombre": "Aciano morado",
+      "nivelSiembra": 15,
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/aciano-morado.webp",
+      "variantes": [
+        {
+          "id": "aciano-morado",
+          "nombre": "Aciano Morado",
+          "color": "morado",
+          "origen": "cruce",
+          "estrellas": 4,
+          "precioVenta": 2165,
+          "imagen": "huerto/images/flores/aciano-morado.webp"
+        }
+      ]
+    },
+    {
+      "id": "aciano-azul",
+      "nombre": "Aciano azul",
+      "nivelSiembra": 15,
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/aciano-azul.webp",
+      "variantes": [
+        {
+          "id": "aciano-azul",
+          "nombre": "Aciano Azul",
+          "color": "azul",
+          "origen": "cruce",
+          "estrellas": 4,
+          "precioVenta": 2165,
+          "imagen": "huerto/images/flores/aciano-azul.webp"
+        }
+      ]
+    },
+    {
+      "id": "aciano-crepúsculo",
+      "nombre": "Aciano crepúsculo",
+      "nivelSiembra": 15,
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/aciano-crepúsculo.webp",
+      "variantes": [
+        {
+          "id": "aciano-crepúsculo",
+          "nombre": "Aciano Crepúsculo",
+          "color": "crepúsculo",
+          "origen": "cruce",
+          "estrellas": 5,
+          "precioVenta": 3460,
+          "imagen": "huerto/images/flores/aciano-crepúsculo.webp"
+        }
+      ]
+    },
+    {
+      "id": "aciano-luminiscente",
+      "nombre": "Aciano luminiscente",
+      "nivelSiembra": 15,
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 300,
+      "categoria": "Común",
+      "imagen": "huerto/images/flores/aciano-luminiscente.webp",
+      "variantes": [
+        {
+          "id": "aciano-luminiscente",
+          "nombre": "Aciano Luminiscente",
+          "color": "luminiscente",
+          "origen": "cruce",
+          "estrellas": 5,
+          "precioVenta": 3460,
+          "imagen": "huerto/images/flores/aciano-luminiscente.webp"
+        }
+      ]
     }
   ]
 }

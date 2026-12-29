@@ -335,6 +335,86 @@
       "certificable": false,
       "origen": "Temporada de Gestión Fantástica (12 dic 2026 – 30 ene 2027). Contenido principal desde el 19 dic 2026. Fuente: heartopia.lol / HatoPedia.",
       "imagen": "huerto/images/siembras/brocoli.webp"
+    },
+    {
+      "id": "pepino",
+      "nombre": "Pepino",
+      "nivelSiembra": 9,
+      "fuenteSemilla": [
+        "Tienda de jardinería"
+      ],
+      "tiempoCrecimientoMinutos": 180,
+      "precioSemilla": 75,
+      "precioVentaEstrellas": [
+        226,
+        302,
+        377,
+        452,
+        678
+      ],
+      "categoria": "Común",
+      "maestriaCosechas": "Novato: 900 · Experto: 2700 · Maestro: 5400 cosechas",
+      "imagen": "huerto/images/siembras/pepino.webp"
+    },
+    {
+      "id": "limon",
+      "nombre": "Limón",
+      "nivelSiembra": 10,
+      "fuenteSemilla": [
+        "Tienda de jardinería"
+      ],
+      "tiempoCrecimientoMinutos": 540,
+      "precioSemilla": 150,
+      "precioVentaEstrellas": [
+        459,
+        615,
+        766,
+        918,
+        1377
+      ],
+      "categoria": "Común",
+      "maestriaCosechas": "Novato: 500 · Experto: 1500 · Maestro: 3000 cosechas",
+      "imagen": "huerto/images/siembras/limon.webp"
+    },
+    {
+      "id": "cebolla",
+      "nombre": "Cebolla",
+      "nivelSiembra": 14,
+      "fuenteSemilla": [
+        "Tienda de jardinería"
+      ],
+      "tiempoCrecimientoMinutos": 660,
+      "precioSemilla": 165,
+      "precioVentaEstrellas": [
+        499,
+        668,
+        833,
+        998,
+        1497
+      ],
+      "categoria": "Común",
+      "maestriaCosechas": "Novato: 500 · Experto: 1500 · Maestro: 3000 cosechas",
+      "imagen": "huerto/images/siembras/cebolla.webp"
+    },
+    {
+      "id": "cereza",
+      "nombre": "Cereza",
+      "nivelSiembra": 15,
+      "fuenteSemilla": [
+        "Tienda de jardinería"
+      ],
+      "tiempoCrecimientoMinutos": 780,
+      "precioSemilla": 175,
+      "precioVentaEstrellas": [
+        533,
+        714,
+        890,
+        1066,
+        1599
+      ],
+      "categoria": "Común",
+      "maestriaCosechas": "Novato: 500 · Experto: 1500 · Maestro: 3000 cosechas",
+      "imagen": "huerto/images/siembras/cereza.webp"
     }
   ]
 }
