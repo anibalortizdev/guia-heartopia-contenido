@@ -9578,7 +9578,7 @@
       "evento": "Álbum de Recuerdos del Pueblo",
       "certificable": false,
       "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
-      "imagen": "cocina/images/pastel conmemorativo del festival de construcción copa del castor.webp"
+      "imagen": "cocina/images/beaver-cup-build-challenge-commemorative-cake.webp"
     },
     {
       "id": "filete wellington",
@@ -9621,7 +9621,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/filete wellington.webp"
+      "imagen": "cocina/images/beef-wellington.webp"
     },
     {
       "id": "macarrón de arándanos",
@@ -9661,7 +9661,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/macarrón de arándanos.webp"
+      "imagen": "cocina/images/blueberry-macaron.webp"
     },
     {
       "id": "torre de macarrón de arándanos",
@@ -9689,7 +9689,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/torre de macarrón de arándanos.webp"
+      "imagen": "cocina/images/blueberry-macaron-tower.webp"
     },
     {
       "id": "tostada de arándano",
@@ -9726,7 +9726,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 120 · Experto: 360 · Maestro: 720 veces",
-      "imagen": "cocina/images/tostada de arándano.webp"
+      "imagen": "cocina/images/blueberry-toast.webp"
     },
     {
       "id": "pastel conmemorativo de búsqueda de ballenas",
@@ -9769,7 +9769,7 @@
       "evento": "Álbum de Recuerdos del Pueblo",
       "certificable": false,
       "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
-      "imagen": "cocina/images/pastel conmemorativo de búsqueda de ballenas.webp"
+      "imagen": "cocina/images/call-of-whales-commemorative-cake.webp"
     },
     {
       "id": "mermelada de cereza",
@@ -9798,7 +9798,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 160 · Experto: 480 · Maestro: 960 veces",
-      "imagen": "cocina/images/mermelada de cereza.webp"
+      "imagen": "cocina/images/cherry-jam.webp"
     },
     {
       "id": "macarrón de cereza",
@@ -9839,7 +9839,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/macarrón de cereza.webp"
+      "imagen": "cocina/images/cherry-macaron.webp"
     },
     {
       "id": "torre de macarrón de cereza",
@@ -9867,7 +9867,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/torre de macarrón de cereza.webp"
+      "imagen": "cocina/images/cherry-macaron-tower.webp"
     },
     {
       "id": "tostada de café",
@@ -9904,7 +9904,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 120 · Experto: 360 · Maestro: 720 veces",
-      "imagen": "cocina/images/tostada de café.webp"
+      "imagen": "cocina/images/coffee-toast.webp"
     },
     {
       "id": "pastel conmemorativo de sombras oníricas",
@@ -9947,7 +9947,7 @@
       "evento": "Álbum de Recuerdos del Pueblo",
       "certificable": false,
       "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
-      "imagen": "cocina/images/pastel conmemorativo de sombras oníricas.webp"
+      "imagen": "cocina/images/dreamlight-cinematics-commemorative-cake.webp"
     },
     {
       "id": "pastel conmemorativo de eco ancestral",
@@ -9990,7 +9990,7 @@
       "evento": "Álbum de Recuerdos del Pueblo",
       "certificable": false,
       "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
-      "imagen": "cocina/images/pastel conmemorativo de eco ancestral.webp"
+      "imagen": "cocina/images/echo-of-ancients-commemorative-cake.webp"
     },
     {
       "id": "macarrón de uva",
@@ -10031,7 +10031,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/macarrón de uva.webp"
+      "imagen": "cocina/images/grape-macaron.webp"
     },
     {
       "id": "torre de macarrón de uva",
@@ -10059,7 +10059,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/torre de macarrón de uva.webp"
+      "imagen": "cocina/images/grape-macaron-tower.webp"
     },
     {
       "id": "mermelada de limón",
@@ -10088,7 +10088,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 160 · Experto: 480 · Maestro: 960 veces",
-      "imagen": "cocina/images/mermelada de limón.webp"
+      "imagen": "cocina/images/lemon-jam.webp"
     },
     {
       "id": "macarrón de limón",
@@ -10129,7 +10129,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/macarrón de limón.webp"
+      "imagen": "cocina/images/lemon-macaron.webp"
     },
     {
       "id": "torre de macarrón de limón",
@@ -10157,7 +10157,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/torre de macarrón de limón.webp"
+      "imagen": "cocina/images/lemon-macaron-tower.webp"
     },
     {
       "id": "macarrón de mandarina",
@@ -10197,7 +10197,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/macarrón de mandarina.webp"
+      "imagen": "cocina/images/mandarin-macaron.webp"
     },
     {
       "id": "torre de macarrón de mandarina",
@@ -10225,7 +10225,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/torre de macarrón de mandarina.webp"
+      "imagen": "cocina/images/mandarin-macaron-tower.webp"
     },
     {
       "id": "macarrón de matcha",
@@ -10265,7 +10265,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/macarrón de matcha.webp"
+      "imagen": "cocina/images/matcha-macaron.webp"
     },
     {
       "id": "torre de macarrón de matcha",
@@ -10293,7 +10293,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/torre de macarrón de matcha.webp"
+      "imagen": "cocina/images/matcha-macaron-tower.webp"
     },
     {
       "id": "tostada con leche cremosa",
@@ -10330,7 +10330,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 120 · Experto: 360 · Maestro: 720 veces",
-      "imagen": "cocina/images/tostada con leche cremosa.webp"
+      "imagen": "cocina/images/milk-toast.webp"
     },
     {
       "id": "pastel conmemorativo de mercado de ensamblaje",
@@ -10373,7 +10373,7 @@
       "evento": "Álbum de Recuerdos del Pueblo",
       "certificable": false,
       "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
-      "imagen": "cocina/images/pastel conmemorativo de mercado de ensamblaje.webp"
+      "imagen": "cocina/images/modular-streets-commemorative-cake.webp"
     },
     {
       "id": "pastel conmemorativo de encuentros misteriosos",
@@ -10416,7 +10416,7 @@
       "evento": "Álbum de Recuerdos del Pueblo",
       "certificable": false,
       "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
-      "imagen": "cocina/images/pastel conmemorativo de encuentros misteriosos.webp"
+      "imagen": "cocina/images/night-of-divination-commemorative-cake.webp"
     },
     {
       "id": "tostada natural",
@@ -10470,7 +10470,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 160 · Experto: 480 · Maestro: 960 veces",
-      "imagen": "cocina/images/tostada natural.webp"
+      "imagen": "cocina/images/original-toast.webp"
     },
     {
       "id": "pastel conmemorativo de festival de fiestas",
@@ -10513,7 +10513,7 @@
       "evento": "Álbum de Recuerdos del Pueblo",
       "certificable": false,
       "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
-      "imagen": "cocina/images/pastel conmemorativo de festival de fiestas.webp"
+      "imagen": "cocina/images/party-festival-commemorative-cake.webp"
     },
     {
       "id": "macarons arcoíris",
@@ -10578,7 +10578,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/macarons arcoíris.webp"
+      "imagen": "cocina/images/rainbow-macaron.webp"
     },
     {
       "id": "torre de macarons arcoíris",
@@ -10628,7 +10628,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/torre de macarons arcoíris.webp"
+      "imagen": "cocina/images/rainbow-macaron-tower.webp"
     },
     {
       "id": "tostada de frambuesa",
@@ -10665,7 +10665,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 120 · Experto: 360 · Maestro: 720 veces",
-      "imagen": "cocina/images/tostada de frambuesa.webp"
+      "imagen": "cocina/images/raspberry-toast.webp"
     },
     {
       "id": "pollo asado",
@@ -10710,7 +10710,7 @@
       "evento": "Periodo de la Tienda de canje de Navidad",
       "certificable": false,
       "origen": "Periodo de la Tienda de canje de Navidad (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
-      "imagen": "cocina/images/pollo asado.webp"
+      "imagen": "cocina/images/roast-chicken.webp"
     },
     {
       "id": "tabla de sashimi de mariscos",
@@ -10875,7 +10875,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 60 · Experto: 180 · Maestro: 360 veces",
-      "imagen": "cocina/images/tabla de sashimi de mariscos.webp"
+      "imagen": "cocina/images/seafood-sashimi-platter.webp"
     },
     {
       "id": "papá noel de fresa",
@@ -10914,7 +10914,7 @@
       "evento": "Periodo de la Tienda de canje de Navidad",
       "certificable": false,
       "origen": "Periodo de la Tienda de canje de Navidad (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
-      "imagen": "cocina/images/papá noel de fresa.webp"
+      "imagen": "cocina/images/strawberry-santa-claus.webp"
     },
     {
       "id": "tostada integral",
@@ -10952,7 +10952,7 @@
       ],
       "categoria": "Común",
       "maestria": "Novato: 120 · Experto: 360 · Maestro: 720 veces",
-      "imagen": "cocina/images/tostada integral.webp"
+      "imagen": "cocina/images/whole-wheat-toast.webp"
     },
     {
       "id": "pastel conmemorativo de temporada de hielo y nieve",
@@ -10995,7 +10995,7 @@
       "evento": "Álbum de Recuerdos del Pueblo",
       "certificable": false,
       "origen": "Álbum de Recuerdos del Pueblo (periodo limitado). Fuente: heartopia.lol / HatoPedia.",
-      "imagen": "cocina/images/pastel conmemorativo de temporada de hielo y nieve.webp"
+      "imagen": "cocina/images/winter-frost-season-commemorative-cake.webp"
     }
   ]
 }

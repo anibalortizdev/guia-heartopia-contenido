@@ -3229,10 +3229,25 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/ingredientes/aguacate.webp",
+      "size": 21016,
+      "sha256": "30bc7b5ee6f8f1e9b6a9c1eab97c6f77f0a75a4a0df2322b645229e7b94a909f"
+    },
+    {
       "path": "cocina/images/ingredientes/ajo-mostaza-silvestre.webp",
       "size": 13120,
       "sha256": "304b9c48204aea31aa12022504d3f640565694f39d6f1c5a8ea599a6ec7145a3",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/almeja-de-perla-gigante.webp",
+      "size": 9928,
+      "sha256": "fde399e46aee9caee2fcddf7fb5bb112ea54de7c3d3620ee4f122601319b4ef0"
+    },
+    {
+      "path": "cocina/images/ingredientes/anguila-europea.webp",
+      "size": 4740,
+      "sha256": "84106a6aa0fb46849a9fb8183b24df803a876c1bc8bed1ad03e994321732eba9"
     },
     {
       "path": "cocina/images/ingredientes/arandano.webp",
@@ -3241,10 +3256,20 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/ingredientes/arandanos.webp",
+      "size": 9892,
+      "sha256": "51bf911c9a940c7d17bc6ae3e314d70aabd65953762c162fa5b9acac959ae156"
+    },
+    {
       "path": "cocina/images/ingredientes/armillaria.webp",
       "size": 7716,
       "sha256": "22fd6f249df59f35a4387addb8fb988800c9531bacb8c998cc9a21f36ba71b39",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/atun-aleta-azul.webp",
+      "size": 7678,
+      "sha256": "56e896109596b7c812701d133ab1090fac45ca6135621a39f9285f091fb9cc30"
     },
     {
       "path": "cocina/images/ingredientes/azucar-glace.webp",
@@ -3259,10 +3284,20 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/ingredientes/besugo-negro.webp",
+      "size": 9004,
+      "sha256": "29affe47407e56da7ba7e7e3480cc88a83e386aeb2a0c8be2d159203cfd2c33e"
+    },
+    {
       "path": "cocina/images/ingredientes/boletales.webp",
       "size": 8608,
       "sha256": "14aaf79df0f352daaab5ca95ac6163300de8a26a33c746753e885c7b07cbdb14",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/caballa.webp",
+      "size": 7504,
+      "sha256": "240e0f0470d7a4bae20e990753bdcc80f9287ad1f5de8e446f3a91467f0865bb"
     },
     {
       "path": "cocina/images/ingredientes/cacao-en-polvo-con-canela.webp",
@@ -3275,6 +3310,11 @@
       "size": 10416,
       "sha256": "b2d43e225fd9a058d2de47296c5dd546b26ba352a68b769b3a9dc1fe5840793a",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/calamar-volador-europeo.webp",
+      "size": 18402,
+      "sha256": "276766a5430a15ab7e2b6914b95b7b00c31913d4136defb2ba6f02df24b41c70"
     },
     {
       "path": "cocina/images/ingredientes/camaron-azul.webp",
@@ -3307,6 +3347,11 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/ingredientes/carambola.webp",
+      "size": 21522,
+      "sha256": "ef9b0d0d3712f19d107e1fd5c43ff50ea7ab83eba1db48f7eb2b3676ccc909c0"
+    },
+    {
       "path": "cocina/images/ingredientes/carbon-vegetal.webp",
       "size": 8978,
       "sha256": "6f76ef64dac035431e83074c4c067b74c6a5fdb748c8680c3fb42c10fa41ab7f",
@@ -3335,6 +3380,16 @@
       "size": 17508,
       "sha256": "261e8cdb43c296b6c47d1b26c2aa85c33d3610684842846a4fc022bf22dc73c2",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/cirujano-aleta-amarilla.webp",
+      "size": 8996,
+      "sha256": "f7b06592e65be1e00d3b68ad79f3261f7e40724e6c0a0e91028f0d5e0f9fc77b"
+    },
+    {
+      "path": "cocina/images/ingredientes/dorado.webp",
+      "size": 8090,
+      "sha256": "0a4676005a046cb5424f46242551e246fa6cf6c19e7f520b365724f7d014b80d"
     },
     {
       "path": "cocina/images/ingredientes/dulce-amarillo.webp",
@@ -3385,10 +3440,20 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/ingredientes/eglefino.webp",
+      "size": 7692,
+      "sha256": "c5cbe329d9fd39e8c262b945c63ac0577f2542c29f1990648eacdda3c5933e69"
+    },
+    {
       "path": "cocina/images/ingredientes/esparrago-de-mar.webp",
       "size": 11188,
       "sha256": "542b22c8b6e0187580370a3d4fba72dc3d20184824d6e093539dacf06b75d352",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/espinoso-de-mar.webp",
+      "size": 7048,
+      "sha256": "8e30252e5d65dab6e34142abfbdf70349faca156939fd05f41aef66bc3a2be9a"
     },
     {
       "path": "cocina/images/ingredientes/frambuesa.webp",
@@ -3397,10 +3462,20 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/ingredientes/fresa.webp",
+      "size": 28566,
+      "sha256": "1c1ba995e9087c6b52d1039a1fdf0609287510d7322a1a5bbc4372a60a0decb3"
+    },
+    {
       "path": "cocina/images/ingredientes/frijol-rojo.webp",
       "size": 10844,
       "sha256": "65128bbddb7578583e7931bff202ae4b58ac881d932b440b26d2b6e724dc2a81",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/grano-de-cacao.webp",
+      "size": 25738,
+      "sha256": "17449032bdb2729963d63a6ebf9dd5cbfdb87044c0c8278b596cfdbae7e38c32"
     },
     {
       "path": "cocina/images/ingredientes/grano-de-cafe.webp",
@@ -3451,6 +3526,21 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/ingredientes/jurel-japones.webp",
+      "size": 8864,
+      "sha256": "8059b1c6d6616ad956d07fcb80c6e8f6af5fb8e0ffb212b25a8f839c64283c19"
+    },
+    {
+      "path": "cocina/images/ingredientes/jurel-real.webp",
+      "size": 12096,
+      "sha256": "d1e3bbc7acc4d1a36bccfdbef4ac266b2d32cf4484305ddf60bddbb86c1c4980"
+    },
+    {
+      "path": "cocina/images/ingredientes/langosta-europea.webp",
+      "size": 17798,
+      "sha256": "7c27d0db2edc9cdff976fd8ae7ac76915f526f64240c6315f6ab08ad3156ef6e"
+    },
+    {
       "path": "cocina/images/ingredientes/leche-condensada.webp",
       "size": 6122,
       "sha256": "c116757a60e158523a90694d7548156e7f4d5f41a3e5b715ce2f372339f00240",
@@ -3461,6 +3551,51 @@
       "size": 7872,
       "sha256": "fc3e0146f675ff707413cfd7ae32f9ff4c8e9c0f72a2c7fe9e874b4f529db1e3",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/listado.webp",
+      "size": 8370,
+      "sha256": "50a29df9ee79da245c0807ff363de97094f6b2cd7de2d58fc1e5368f0d001cc2"
+    },
+    {
+      "path": "cocina/images/ingredientes/lubina-marina.webp",
+      "size": 10790,
+      "sha256": "3315eecf558897557085efa96335fb2b8dca7d497e041fd4608e60144a1831f7"
+    },
+    {
+      "path": "cocina/images/ingredientes/macarons-arcoiris.webp",
+      "size": 26558,
+      "sha256": "89c3515f2df0bc12c358492fa494b4d8439999beec203fc5e99cf4f75fb31baa"
+    },
+    {
+      "path": "cocina/images/ingredientes/macarron-de-arandanos.webp",
+      "size": 30736,
+      "sha256": "71e4221eb2695aa723abce576270fee66574573a3917721e8629482a3bba6ed5"
+    },
+    {
+      "path": "cocina/images/ingredientes/macarron-de-cereza.webp",
+      "size": 30806,
+      "sha256": "76d892704e56091cbb1dce20d1778c63a20fa1f8ffcadf59ec30834513dd9c18"
+    },
+    {
+      "path": "cocina/images/ingredientes/macarron-de-limon.webp",
+      "size": 28996,
+      "sha256": "50bd43daa12689f41e6d83566951c01f12bd7c82d7ac545e8c2fa4c2abbd12dc"
+    },
+    {
+      "path": "cocina/images/ingredientes/macarron-de-mandarina.webp",
+      "size": 30498,
+      "sha256": "5904d00a12e4cafe1b17aa629d18d080ada79ef746b95fef11c31c8200933d4b"
+    },
+    {
+      "path": "cocina/images/ingredientes/macarron-de-matcha.webp",
+      "size": 24922,
+      "sha256": "827eff316e7dc24f571644eda3445bb78f7d1cc9de66e5b71fbd642150dfda6d"
+    },
+    {
+      "path": "cocina/images/ingredientes/macarron-de-uva.webp",
+      "size": 30162,
+      "sha256": "d50b0b778918f79f7b41cdc1fb3dfb7500ed5b8fbf05cb0b9b162606e29b9b2b"
     },
     {
       "path": "cocina/images/ingredientes/maleza.webp",
@@ -3499,10 +3634,20 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/ingredientes/mejillon.webp",
+      "size": 6490,
+      "sha256": "70ed5f4c2d4514b537d6abfb439232fc2aea876832de168dd10bb56cb1375f24"
+    },
+    {
       "path": "cocina/images/ingredientes/mostaza-silvestre.webp",
       "size": 7846,
       "sha256": "feda7176a580d1a94e3c90a8e9791c2f25ff1eb1193442e684218e0c158b6277",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/opah.webp",
+      "size": 11546,
+      "sha256": "3fac3b776e452595101a9773440977b0e53c284c09b19723b66275a570b5850f"
     },
     {
       "path": "cocina/images/ingredientes/paquete-de-azucar-moreno-primaveral.webp",
@@ -3515,6 +3660,86 @@
       "size": 8298,
       "sha256": "d36d79f1ba21820f2b82b89c61ad39373c4e49687dbcacf5c5f1b7e5e59b8f87",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-damisela.webp",
+      "size": 10320,
+      "sha256": "c42922c8d706a3b6b2abcb58c6ce42378f451a38987a444c552826a71e99f67b"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-espada.webp",
+      "size": 8034,
+      "sha256": "fa3ad33787f07bb0c2e65a3277347c9917dc3d591f6f48c0eca5fa59307fe68f"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-gar-dorado-claro.webp",
+      "size": 6144,
+      "sha256": "bb062ee2310e18c37a14c90ca1b0d9c59bd4a9094fde154966473232daf653ba"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-gar-dorado.webp",
+      "size": 5756,
+      "sha256": "64ec89e8f59146630d73fa89d1e09db19f36fe4502ebc0b39df34de316df02af"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-gar-moteado-marron.webp",
+      "size": 7432,
+      "sha256": "30558debcc3610e1e4e290cbee475c58fddc8ffc80f393aae5a2ebf0a4eea6a6"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-gar-moteado-negro.webp",
+      "size": 6550,
+      "sha256": "d58d75f94a8423f2a1bfe2feb55e962ff9aa737f12606ac539d384864ac07eba"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-gar-plateado.webp",
+      "size": 6282,
+      "sha256": "20a144e5935cbeb62854b9972269671b8bb4f99e8da5073861406b173471a742"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-globo-de-cristal-nevado.webp",
+      "size": 10564,
+      "sha256": "2049f4719227875ec5de6186a947baecbdb3b573d769d51b76c91bdf04aff3c9"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-leon.webp",
+      "size": 20408,
+      "sha256": "d760cb773d95e087e548cf118c228c2b2d20177d85c414415638b8a27348136b"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-luna.webp",
+      "size": 8672,
+      "sha256": "6844c52fa9bba8d076255522ddc5783e98fd6a0f878aec1563c03b13a87f32bb"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-rape.webp",
+      "size": 11300,
+      "sha256": "d86a4cd0f9f657260658c3e814e9f3c0315fa1a79215be208b8c33c85794b144"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-remo-gigante.webp",
+      "size": 12700,
+      "sha256": "5853b0f0c9471892f90475d022d4fb521a35f0fbf25cb58b112b3fe7f477ce76"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-rubio.webp",
+      "size": 12248,
+      "sha256": "5c667890da73b316fd85c71068a1bb7530533a17355d7050acd672971aa5cd22"
+    },
+    {
+      "path": "cocina/images/ingredientes/pez-sable.webp",
+      "size": 4784,
+      "sha256": "e3acacb91442acc14bafa074f20c5debdaed7b787da9655bc48a77e0fbc51f2f"
+    },
+    {
+      "path": "cocina/images/ingredientes/pina.webp",
+      "size": 28266,
+      "sha256": "2319b4c0b5bae9ac22c8f5c5527b4f4b6b5dbc0595783723aebc7a0139f80040"
+    },
+    {
+      "path": "cocina/images/ingredientes/platija-europea.webp",
+      "size": 7584,
+      "sha256": "cf5852d2fb2dce3d6f45731c01ffd9c3c1041e62b8fb9787910f6deddb377bc4"
     },
     {
       "path": "cocina/images/ingredientes/pollo-as.webp",
@@ -3540,10 +3765,25 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/ingredientes/pulpo-comun.webp",
+      "size": 18858,
+      "sha256": "5a30add42b0a283e119691145954ff50c078be60a2db927e651526d9e7f1ff7a"
+    },
+    {
+      "path": "cocina/images/ingredientes/pulpo-pigmeo-del-atlantico.webp",
+      "size": 19474,
+      "sha256": "fdc3564c5647e5eb92543f8c43a44e8960ac1c3c105680ea520dd20081af596e"
+    },
+    {
       "path": "cocina/images/ingredientes/queso.webp",
       "size": 8146,
       "sha256": "b1db0afa06bb567c821215af3c817b5951a2de003577363179df1dabf8fd31ac",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/quimera-del-atlantico.webp",
+      "size": 9590,
+      "sha256": "1cb3eca6944aee379bf6286fb6158c5510122cc24134f64f56516aeef28654e5"
     },
     {
       "path": "cocina/images/ingredientes/res-as.webp",
@@ -3552,10 +3792,25 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/ingredientes/rodaballo.webp",
+      "size": 7632,
+      "sha256": "e74fa3222e09b55305a9d9ed3eaa4d390e13b7e4fa902c7400943e6c3467d2ca"
+    },
+    {
       "path": "cocina/images/ingredientes/rosa-roja.webp",
       "size": 17350,
       "sha256": "4a0700ef5f8b0d000aec80ac3e8190c46ca26dc704ec5d090458508d3052b2fc",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/salmon-del-atlantico.webp",
+      "size": 10582,
+      "sha256": "78a62ccfa3cf86f85a7b69082665b680393dcf224b060c066a1209dd0a8cf774"
+    },
+    {
+      "path": "cocina/images/ingredientes/salmonete-listado.webp",
+      "size": 9368,
+      "sha256": "edab81ae9356b847680b845a3f5e267d3d3ea233b4d919d10e83f017bd254dc4"
     },
     {
       "path": "cocina/images/ingredientes/salsa-de-osmanto.webp",
@@ -3574,6 +3829,26 @@
       "size": 10612,
       "sha256": "418ccf6700b533fe5637dda9b2cd4ae79bb7505293ad73b49536a1957bab109e",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/sardina.webp",
+      "size": 9800,
+      "sha256": "8596de105cd6695529522645ef21abccdc1b57f9302106d83bd14c18c77aaddc"
+    },
+    {
+      "path": "cocina/images/ingredientes/sepia-atigrada.webp",
+      "size": 15534,
+      "sha256": "f974d45d454e443da37f324a74fcbb92f11076630f5946c4ce57d1dba239b992"
+    },
+    {
+      "path": "cocina/images/ingredientes/sepia-dorada.webp",
+      "size": 14822,
+      "sha256": "2deaeb8c46a216fd02f0ab0fae8fd8b40cf1ab89640a43fac2f6d99a891a4417"
+    },
+    {
+      "path": "cocina/images/ingredientes/sepia-sin-espinas.webp",
+      "size": 16340,
+      "sha256": "0f11ab7347167d013cd5d6cdcfec0d5fbc6336d3b145abba165af5b19a55c5f9"
     },
     {
       "path": "cocina/images/ingredientes/seta-ostra.webp",
@@ -3600,10 +3875,30 @@
       "minAppVersionCode": 44
     },
     {
+      "path": "cocina/images/ingredientes/uchuva.webp",
+      "size": 26104,
+      "sha256": "ef3c50d9c141914f02193c578bc01cb09a0bc8c53e4ff4a969e3880595ec569f"
+    },
+    {
+      "path": "cocina/images/ingredientes/uva-de-mar.webp",
+      "size": 19186,
+      "sha256": "552ff86289bf74c0d493f99d4cf2ef9139d42787dd594db0625c76287a34aba9"
+    },
+    {
+      "path": "cocina/images/ingredientes/uva.webp",
+      "size": 18632,
+      "sha256": "b5ebc3dfb99252aef1c02f800edadb7f910c3b955feda474ba63be8eb4e40daa"
+    },
+    {
       "path": "cocina/images/ingredientes/uvas-de-mar.webp",
       "size": 19186,
       "sha256": "552ff86289bf74c0d493f99d4cf2ef9139d42787dd594db0625c76287a34aba9",
       "minAppVersionCode": 44
+    },
+    {
+      "path": "cocina/images/ingredientes/vieira.webp",
+      "size": 7572,
+      "sha256": "90c807a2bcb5ec50d48f359f28dd4d956a53c4f9d72d5db28cc00ea98da1c5c9"
     },
     {
       "path": "cocina/images/ingredientes/wakame.webp",
@@ -4481,8 +4776,8 @@
     },
     {
       "path": "cocina/recetas.json",
-      "size": 254462,
-      "sha256": "7507a24c1078bc3e84919e1b594e1c812cb18a03b507483e5ad5d34e13602c36",
+      "size": 254246,
+      "sha256": "6cca4d6925caf0cf8117bbee2d3c29c37840784773107e2a26576a8cf6d56304",
       "minAppVersionCode": 39
     },
     {
