@@ -1,5 +1,19 @@
 [
   {
+    "code": "p9k3n7a5m2r8",
+    "recompensa": "Estrella de los deseos ×3, Kit de reparación ×3, Potenciador de crecimiento ×10",
+    "fechaInicio": "2026-12-29",
+    "fechaVencimiento": "2027-02-05",
+    "fuente": "Beneficio semanal D.G. / Baboo, 29 dic 2026. Caduca el 5 feb 2027 a las 10:59 (UTC-5)."
+  },
+  {
+    "code": "BIZBOOM",
+    "recompensa": "Cristal de luz de luna ×30",
+    "fechaInicio": "2026-12-29",
+    "fechaVencimiento": "2027-01-31",
+    "fuente": "Regalo sorpresa de fin de año D.G. / Baboo, 29 dic 2026. Caduca el 31 ene 2027 a las 10:59 (UTC-5)."
+  },
+  {
     "code": "FULLHOUSE",
     "recompensa": "Cristal de luz de luna ×10",
     "fechaInicio": "2026-12-22",
