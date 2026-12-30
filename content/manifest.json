@@ -5868,8 +5868,8 @@
     },
     {
       "path": "huerto/siembras.json",
-      "size": 10805,
-      "sha256": "07dc3751f51781f8c2228d35de585bb11edc36476a9c9628bb3eb924aba6b096",
+      "size": 10733,
+      "sha256": "9303ec6d186e28aae0283cc48dfe477bbeb6c39aeead8e8585f29ab6fc127c5b",
       "minAppVersionCode": 38
     }
   ]

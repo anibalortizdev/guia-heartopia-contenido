@@ -340,9 +340,7 @@
       "id": "pepino",
       "nombre": "Pepino",
       "nivelSiembra": 9,
-      "fuenteSemilla": [
-        "Tienda de jardinería"
-      ],
+      "fuenteSemilla": "Tienda de jardinería",
       "tiempoCrecimientoMinutos": 180,
       "precioSemilla": 75,
       "precioVentaEstrellas": [
@@ -360,9 +358,7 @@
       "id": "limon",
       "nombre": "Limón",
       "nivelSiembra": 10,
-      "fuenteSemilla": [
-        "Tienda de jardinería"
-      ],
+      "fuenteSemilla": "Tienda de jardinería",
       "tiempoCrecimientoMinutos": 540,
       "precioSemilla": 150,
       "precioVentaEstrellas": [
@@ -380,9 +376,7 @@
       "id": "cebolla",
       "nombre": "Cebolla",
       "nivelSiembra": 14,
-      "fuenteSemilla": [
-        "Tienda de jardinería"
-      ],
+      "fuenteSemilla": "Tienda de jardinería",
       "tiempoCrecimientoMinutos": 660,
       "precioSemilla": 165,
       "precioVentaEstrellas": [
@@ -400,9 +394,7 @@
       "id": "cereza",
       "nombre": "Cereza",
       "nivelSiembra": 15,
-      "fuenteSemilla": [
-        "Tienda de jardinería"
-      ],
+      "fuenteSemilla": "Tienda de jardinería",
       "tiempoCrecimientoMinutos": 780,
       "precioSemilla": 175,
       "precioVentaEstrellas": [
